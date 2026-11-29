@@ -18,8 +18,9 @@
         ]
     },
     "checkver": {
-        "github": "https://github.com/nunodxxd/AMD-Software-Adrenalin",
-        "regex": "(?<name>whql-amd-software-adrenalin-edition-([\\d.]+)-win10-win11-\\w+-vega-polaris.exe)"
+        "url": "https://api.github.com/repos/nunodxxd/AMD-Software-Adrenalin/releases?per_page=20",
+        "jsonpath": "$[*].assets[?(@.name =~ /vega-polaris/)].name",
+        "regex": "(?<name>whql-amd-software-adrenalin-edition-([\\d.]+)-win10-win11-\\w+-vega-polaris\\.exe)"
     },
     "autoupdate": {
         "architecture": {

@@ -23,7 +23,7 @@
     ],
     "checkver": {
         "github": "https://github.com/sekaiacg/lptools",
-        "regex": "/releases/tag/lptools-(.*?)\""
+        "regex": "^lptools-(.*)$"
     },
     "autoupdate": {
         "architecture": {

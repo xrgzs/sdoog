@@ -1,5 +1,5 @@
 {
-    "version": "2.0.9",
+    "version": "2.2.5",
     "description": "🍒 Cherry Studio is a desktop client that supports for multiple LLM providers.",
     "homepage": "https://cherry-ai.com/",
     "license": {
@@ -8,13 +8,13 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.0.9/Cherry-Studio-2.0.9-x64-setup.exe#/dl.7z",
-            "hash": "sha512:88ed9382838d37eccccd0c252deb714b0e83b8f6d9821b2c621a49168c9c057db6c81b9c472edf795f57f0e207cfe23f854b9293f28752d66a87c8d258f6bcf6",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-x64-setup.exe#/dl.7z",
+            "hash": "sha512:89ec61dc8f0f4ef57be6acde838644ef4fc179e0aaa43e7282dd591d0d13814821335e5f7a36d5f246ae2129931a93d59f6da17f0e04382cbba3078b351381b0",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         },
         "arm64": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.0.9/Cherry-Studio-2.0.9-arm64-setup.exe#/dl.7z",
-            "hash": "8c417426a5b08a25e4ca380b1541d75fae70e40ab11c79440bda28cbbd71e08b",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-arm64-setup.exe#/dl.7z",
+            "hash": "77e54ba5722cd8598dc1b95ea24ae8437bf47cd6b3b30c3e54d87a6526129d88",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
         }
     },
@@ -43,7 +43,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-x64-setup.exe#/dl.7z",
+                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-win-x64-setup.exe#/dl.7z",
                 "hash": {
                     "mode": "extract",
                     "url": "$baseurl/latest.yml",
@@ -51,7 +51,7 @@
                 }
             },
             "arm64": {
-                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-arm64-setup.exe#/dl.7z",
+                "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v$version/Cherry-Studio-$version-win-arm64-setup.exe#/dl.7z",
                 "hash": {
                     "mode": "download"
                 }

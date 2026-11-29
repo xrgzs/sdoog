@@ -1,20 +1,20 @@
 {
-    "version": "7.6.9",
+    "version": "7.6.10",
     "description": "PowerShell 是一种跨平台的任务自动化解决方案，由命令行 shell、脚本语言和配置管理框架组成。",
     "homepage": "https://github.com/PowerShell/PowerShell",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.9/PowerShell-7.6.9-win-x64.msi#/installer.exe",
-            "hash": "50d33c7494aaf82b987cfd4de3f232d04f91fdd4c0deeca8a669cced3e7cf8f9"
+            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-x64.msi#/installer.exe",
+            "hash": "7d8daea48b450d4d62fcd1ac4d6faa7ac2db5e11aba5061ee81b7496adca8c07"
         },
         "32bit": {
-            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.9/PowerShell-7.6.9-win-x86.msi#/installer.exe",
-            "hash": "067659d573a953ff93d1bdd87d7cdd3c34bf1b9c8b9226c5c2164215f3c37608"
+            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-x86.msi#/installer.exe",
+            "hash": "11effd627102455791c22bc06528633c775803f91fea295f96fa6386e7e881a6"
         },
         "arm64": {
-            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.9/PowerShell-7.6.9-win-arm64.msi#/installer.exe",
-            "hash": "f29d127a798da0d3fec9224171ae4d85453ecb466ce53a957237bca4008c1d2b"
+            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-arm64.msi#/installer.exe",
+            "hash": "732af00c51162ecb6826ba630f19bf6536c3ce7c3b740160660ddcfb51606780"
         }
     },
     "installer": {
@@ -24,7 +24,11 @@
             "Remove-Item \"$dir\\installer.msi\" -Force -ErrorAction SilentlyContinue | Out-Null"
         ]
     },
-    "checkver": "github",
+    "checkver": {
+        "url": "https://api.github.com/repos/PowerShell/PowerShell/releases?per_page=30",
+        "jsonpath": "$[?(@.prerelease == false && @.assets[*].name =~ /win-x64\\.msi/)].tag_name",
+        "regex": "v([\\d.]+)"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {
@@ -38,8 +42,7 @@
             }
         },
         "hash": {
-            "url": "https://github.com/PowerShell/PowerShell/releases/tag/v$version/",
-            "regex": "$basename\\s*<ul>\\s*<li>$sha256"
+            "url": "$baseurl/hashes.sha256"
         }
     }
 }

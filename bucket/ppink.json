@@ -29,7 +29,7 @@
     ],
     "checkver": {
         "github": "https://github.com/pubpub-zz/ppInk",
-        "regex": "/releases/tag/v(.*?)\""
+        "regex": "^v(.*)$"
     },
     "autoupdate": {
         "url": "https://github.com/pubpub-zz/ppInk/releases/download/v$version/ppInk.$version.zip"

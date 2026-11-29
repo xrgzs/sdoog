@@ -17,7 +17,7 @@
         ]
     },
     "checkver": {
-        "regex": "(?<url>https://downloadmirror.intel.com/.*/gfx_win_(?<intelver>.*).exe)",
+        "regex": "(?<url>https://downloadmirror\\.intel\\.com/\\d+/gfx_win_(?<intelver>[\\d.]+)\\.exe)",
         "replace": "32.0.${intelver}"
     },
     "autoupdate": {

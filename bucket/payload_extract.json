@@ -16,7 +16,7 @@
     "bin": "payload_extract.exe",
     "checkver": {
         "github": "https://github.com/sekaiacg/payload_extract",
-        "regex": "/releases/tag/v(.*?)\""
+        "regex": "^v(.*)$"
     },
     "autoupdate": {
         "architecture": {

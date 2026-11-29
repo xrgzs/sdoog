@@ -1,5 +1,5 @@
 {
-    "version": "16.8.0.33445",
+    "version": "16.8.0.34767",
     "description": "向日葵 for Windows 安装后即可发起和接受远程控制，提供安全顺畅的远程体验",
     "homepage": "https://sunlogin.oray.com/",
     "license": {
@@ -7,8 +7,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_x64_16.8.0.33445.exe#/SunloginClient.exe",
-            "hash": "d1003f291088e024932e4d4de19e4dcf2da282dd8fc1c0153402e562583d0cb7"
+            "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_x64_16.8.0.34767.exe#/SunloginClient.exe",
+            "hash": "30f049cd70f8fd34f0f3a7a288bbfc7ac56ebebc1e0d9f5c8211f4ae3e376ea1"
         },
         "32bit": {
             "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_16.8.0.33445.exe#/SunloginClient.exe",
@@ -22,16 +22,33 @@
         ]
     ],
     "checkver": {
-        "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_x64.exe.ver",
-        "regex": "(\\d+\\.[\\d.]+)"
+        "script": [
+            "$base = 'https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin'",
+            "function Get-Ver($name) {",
+            "    foreach ($i in 1..4) {",
+            "        try {",
+            "            $r = Invoke-RestMethod \"$base/$name\" -TimeoutSec 30",
+            "            if ($r) { return \"$r\".Trim() }",
+            "        } catch { }",
+            "        Start-Sleep -Seconds 2",
+            "    }",
+            "    return ''",
+            "}",
+            "$x64 = Get-Ver 'SUNLOGIN_X_WINDOWS_x64.exe.ver'",
+            "$x86 = Get-Ver 'SUNLOGIN_X_WINDOWS.exe.ver'",
+            "if (!$x64) { throw 'failed to read SUNLOGIN_X_WINDOWS_x64.exe.ver' }",
+            "return \"$x64 $x86\""
+        ],
+        "regex": "^(?<x64>[\\d.]+)\\s+(?<x86>[\\d.]+)$",
+        "replace": "${x64}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_x64_$version.exe#/SunloginClient.exe"
+                "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_x64_$matchX64.exe#/SunloginClient.exe"
             },
             "32bit": {
-                "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_$version.exe#/SunloginClient.exe"
+                "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Sunlogin/SUNLOGIN_X_WINDOWS_$matchX86.exe#/SunloginClient.exe"
             }
         },
         "hash": {

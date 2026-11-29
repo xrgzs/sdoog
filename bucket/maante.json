@@ -1,12 +1,12 @@
 {
-    "version": "1.6.0-MXU",
+    "version": "1.7.0-MXU",
     "description": "MAA异环小助手，由MAAFramework强力驱动！",
     "license": "GPL-3.0-only",
-    "homepage": "https://github.com/1bananachicken/MaaNTE",
+    "homepage": "https://github.com/Maa-NTE/MaaNTE",
     "architecture": {
         "64bit": {
-            "hash": "5d9741d6ad70642c3177fc8ea46c4dba07f7831454da6f713dabc2caeb7b54c5",
-            "url": "https://github.com/1bananachicken/MaaNTE/releases/download/v1.6.0/MaaNTE-win-x86_64-v1.6.0-MXU.zip"
+            "hash": "a4f3cacf1f0b319aa70b20943cdb6032eb5bf487a91273d6f5df6c0a2974263b",
+            "url": "https://github.com/Maa-NTE/MaaNTE/releases/download/v1.7.0/MaaNTE-win-x86_64-v1.7.0-MXU.zip"
         }
     },
     "shortcuts": [
@@ -20,14 +20,14 @@
         "backup"
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/1bananachicken/MaaNTE/releases?per_page=1",
+        "url": "https://api.github.com/repos/Maa-NTE/MaaNTE/releases?per_page=1",
         "jsonpath": "$[0].assets[0].browser_download_url",
-        "regex": "https://github.com/1bananachicken/MaaNTE/releases/download/v(?<tag>.+)/MaaNTE-win-x86_64-v(.+).zip"
+        "regex": "https://github.com/Maa-NTE/MaaNTE/releases/download/v(?<tag>.+)/MaaNTE-win-x86_64-v(.+)\\.zip"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/1bananachicken/MaaNTE/releases/download/v$matchTag/MaaNTE-win-x86_64-v$version.zip"
+                "url": "https://github.com/Maa-NTE/MaaNTE/releases/download/v$matchTag/MaaNTE-win-x86_64-v$version.zip"
             }
         }
     }

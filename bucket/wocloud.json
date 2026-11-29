@@ -36,8 +36,11 @@
         "Remove-Junction \"$env:APPDATA\\wocloud\""
     ],
     "checkver": {
-        "script": "Invoke-RestMethod -Uri \"https://pack.pan.wo.cn/download/latest.yml?t=$(Get-Date -Format FileDateTime)\"",
-        "regex": "version: (.*)"
+        "script": [
+            "$y = Invoke-RestMethod -Uri \"https://pack.pan.wo.cn/download/latest.yml?t=$(Get-Date -Format FileDateTime)\"",
+            "($y -split \"`r?`n\")[0] -replace '^version:\\s*', ''"
+        ],
+        "regex": "([\\d.]+)"
     },
     "autoupdate": {
         "url": "https://pack.pan.wo.cn/download/WoCloud-$version.exe#/dl.7z"

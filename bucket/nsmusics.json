@@ -29,7 +29,7 @@
     ],
     "checkver": {
         "github": "https://github.com/Super-Badmen-Viper/NSMusicS",
-        "regex": "/releases/tag/NSMusicS-(?:v|V)?([\\d.]+)"
+        "regex": "^NSMusicS-(?:v|V)?([\\d.]+)$"
     },
     "autoupdate": {
         "architecture": {
