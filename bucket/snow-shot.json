@@ -1,50 +1,41 @@
 {
-    "version": "0.7.8-beta",
+    "version": "1.6.8",
     "description": "SnowShot 是一款功能强大的截图工具，集成了文字识别、翻译和 AI 对话等功能",
-    "homepage": "https://github.com/mg-chao/snow-shot",
-    "license": "Apache-2.0|GPL-3.0-only",
+    "homepage": "https://snowshot.top",
+    "license": "GPL-3.0-or-later",
+    "notes": "升级前请先退出 Snow Shot，并使用 scoop update snowshot 代替软件内置的更新功能。",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mg-chao/snow-shot/releases/download/v0.7.8-beta/Snow.Shot_0.7.8-beta_windows-x64-portable.zip",
-            "extract_dir": "Snow Shot_0.7.8-beta_windows-x64-portable",
-            "hash": "f3747eb9cd256bb7f35c43c2218a83090af58830fe482d2975cea154f8de80ed"
+            "url": "https://github.com/mg-chao/snow-shot/releases/download/v1.6.8_snow-shot/snow-shot-1.6.8-windows-x64-portable.zip",
+            "hash": "d7df08811a6c97634cd60182039f192b0564640e9204d71a8f1b3fc27f7979e7"
         }
     },
+    "bin": [
+        [
+            "bin\\snow_shot.exe",
+            "snowshot"
+        ]
+    ],
     "shortcuts": [
         [
-            "snowshot.exe",
+            "bin\\snow_shot.exe",
             "Snow Shot"
         ]
     ],
-    "installer": {
-        "script": [
-            ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
-            "New-PersistDirectory \"$env:LOCALAPPDATA\\com.chao.snowshot\" \"$persist_dir\\LocalAppData\" -Migrate",
-            "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Force -Recurse"
-        ]
-    },
-    "pre_uninstall": [
-        "$bucket = $install.bucket",
-        ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
-        "Stop-App",
-        "Remove-Junction \"$env:LOCALAPPDATA\\com.chao.snowshot\""
-    ],
-    "persist": [
-        "configs",
-        "plugins",
-        "stores",
-        "captureHistoryImages"
-    ],
+    "persist": "bin\\portable",
     "checkver": {
-        "url": "https://github.com/mg-chao/snow-shot/releases/latest/download/latest.json",
-        "jsonpath": "$.version"
+        "url": "https://api.github.com/repos/mg-chao/snow-shot/releases?per_page=20",
+        "jsonpath": "$[?(@.prerelease == false)].tag_name",
+        "regex": "v([\\d.]+)_snow-shot"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/mg-chao/snow-shot/releases/download/v$version/Snow.Shot_$version_windows-x64-portable.zip",
-                "extract_dir": "Snow Shot_$version_windows-x64-portable"
+                "url": "https://github.com/mg-chao/snow-shot/releases/download/v$version_snow-shot/snow-shot-$version-windows-x64-portable.zip"
             }
+        },
+        "hash": {
+            "url": "$url.sha256"
         }
     }
 }

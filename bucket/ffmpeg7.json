@@ -21,8 +21,10 @@
     ],
     "persist": "fonts",
     "checkver": {
-        "url": "https://api.github.com/repos/GyanD/codexffmpeg/releases?per_page=100",
-        "regex": "/releases/tag/(7\\.[\\d.]+)\""
+        "url": "https://api.github.com/repos/GyanD/codexffmpeg/git/matching-refs/tags/7.",
+        "jsonpath": "$[*].ref",
+        "regex": "refs/tags/(7\\.[\\d.]+)",
+        "reverse": true
     },
     "autoupdate": {
         "architecture": {

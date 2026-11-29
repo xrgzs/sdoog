@@ -1,10 +1,10 @@
 {
-    "version": "2.8.12",
+    "version": "2.8.15",
     "description": "联通云盘是中国联通面向个人及家庭用户全新推出的一款智慧云端存储产品，旨在满足用户的海量数据存储、家庭内容共享和极速数据传输的需求。具有智能相册、畅快下载、微信备份和家庭分组等丰富多彩的智能云存储功能。",
     "homepage": "https://pan.wo.cn/",
     "license": "Proprietary",
-    "hash": "68a41919eb424e6776377baddb385d3ebbdc5040bf537fa59c1e36fe5bcd65a7",
-    "url": "https://pack.pan.wo.cn/download/WoCloud-2.8.12.exe#/dl.7z",
+    "hash": "989ddd1ffb0c6c7d014ad4f6ca7222ff51e17b388bc2d83e6233433555744173",
+    "url": "https://pack.pan.wo.cn/download/WoCloud-2.8.15.exe#/dl.7z",
     "shortcuts": [
         [
             "WoCloud.exe",
@@ -36,8 +36,11 @@
         "Remove-Junction \"$env:APPDATA\\wocloud\""
     ],
     "checkver": {
-        "script": "Invoke-RestMethod -Uri \"https://pack.pan.wo.cn/download/latest.yml?t=$(Get-Date -Format FileDateTime)\"",
-        "regex": "version: (.*)"
+        "script": [
+            "$y = Invoke-RestMethod -Uri \"https://pack.pan.wo.cn/download/latest.yml?t=$(Get-Date -Format FileDateTime)\"",
+            "($y -split \"`r?`n\")[0] -replace '^version:\\s*', ''"
+        ],
+        "regex": "([\\d.]+)"
     },
     "autoupdate": {
         "url": "https://pack.pan.wo.cn/download/WoCloud-$version.exe#/dl.7z"

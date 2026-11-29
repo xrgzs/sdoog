@@ -1,13 +1,13 @@
 {
     "##": "苏妈NB，指定官网爬取会卡死",
-    "version": "25.9.1",
+    "version": "26.11.2",
     "description": "AMD Software: Adrenalin Edition Driver for Windows® 10 & Windows® 11 64-bit",
     "homepage": "https://github.com/nunodxxd/AMD-Software-Adrenalin",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nunodxxd/AMD-Software-Adrenalin/releases/download/25.9.1/whql-amd-software-adrenalin-edition-25.9.1-win10-win11-sep-rdna.exe#/dl.7z",
-            "hash": "e26b633fc730884efd5670741d8041634efeaf6f0ae802a01730385c74fefbd3"
+            "url": "https://github.com/nunodxxd/AMD-Software-Adrenalin/releases/download/26.11.2/whql-amd-software-adrenalin-edition-26.11.2-win11-c.exe#/dl.7z",
+            "hash": "d110847beac0a0f7356104531ebae119c0140ab16bbbf0bdf596fbc71a29e36b"
         }
     },
     "extract_to": "installer",
@@ -18,8 +18,9 @@
         ]
     },
     "checkver": {
-        "github": "https://github.com/nunodxxd/AMD-Software-Adrenalin",
-        "regex": "(?<name>whql-amd-software-adrenalin-edition-([\\d.]+)-win10-win11-\\w+-rdna.exe)"
+        "url": "https://api.github.com/repos/nunodxxd/AMD-Software-Adrenalin/releases?per_page=20",
+        "jsonpath": "$[?(@.prerelease == false)].assets[?(@.name =~ /^whql-amd-software-adrenalin-edition-[\\d.]+-win11-[a-z]\\.exe$/)].name",
+        "regex": "(?<name>whql-amd-software-adrenalin-edition-([\\d.]+)-win11-[a-z]\\.exe)"
     },
     "autoupdate": {
         "architecture": {

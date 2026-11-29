@@ -1,12 +1,12 @@
 {
-    "version": "32.0.101.9150",
+    "version": "32.0.101.9175",
     "description": "Intel® Graphics Driver for Intel® Arc™ A-Series Graphics, Intel® Iris® Xe Graphics, and Intel® Core™ Ultra Processors with Intel® Arc™ Graphics.",
     "homepage": "https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://downloadmirror.intel.com/930514/gfx_win_101.9150.exe#/dl.7z",
-            "hash": "a4ac7a4a3c272d9fc821330b57c949b2b5602f7d8758257cf61b8eb743079171"
+            "url": "https://downloadmirror.intel.com/932449/gfx_win_101.9175.exe#/dl.7z",
+            "hash": "707dfead0486e77b635eba606508eaa2fc9c972f6cca2484914dcfcfc906447d"
         }
     },
     "extract_to": "installer",
@@ -17,17 +17,13 @@
         ]
     },
     "checkver": {
-        "regex": "(?<url>https://downloadmirror.intel.com/.*/gfx_win_(?<intelver>.*).exe)",
+        "regex": "(?<url>https://downloadmirror\\.intel\\.com/\\d+/gfx_win_(?<intelver>[\\d.]+)\\.exe)",
         "replace": "32.0.${intelver}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "$matchUrl#/dl.7z",
-                "hash": {
-                    "url": "https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html",
-                    "regex": "SHA256: ([a-fA-F0-9]{64})"
-                }
+                "url": "$matchUrl#/dl.7z"
             }
         }
     }

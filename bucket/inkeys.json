@@ -1,23 +1,23 @@
 {
     "##": "https://www.inkeys.top/",
-    "version": "20260713a",
+    "version": "20261109a",
     "description": "Windows screen annotation tool with efficient annotation and rich features, Make screen demonstrations simpler, teaching more efficient, suitable for touch devices and computers.",
     "homepage": "https://github.com/Alan-CRL/Inkeys",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "32bit": {
-            "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20260713a/Inkeys20260713a-x86.zip",
-            "hash": "8573f07b6718948abd8c8455beada807af1b038ab3bf21301cb6ddb1ea51c90e",
+            "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-x86.zip",
+            "hash": "d802f6cc9eeddea9ba3435305ab6e107e6766bf761e24afa2b59f38160c6f1c5",
             "extract_dir": "Inkeys"
         },
         "64bit": {
-            "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20260713a/Inkeys20260713a-x64.zip",
-            "hash": "18c4e53e25deb77466196691ccd8eb98ce048f5c33fe3f8006ed181b404c4f66",
+            "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-x64.zip",
+            "hash": "ec8899ff698a8e7229e3bbf214bac151464c1c62ac0945ee1f8f20e613d0898d",
             "extract_dir": "Inkeys64"
         },
         "arm64": {
-            "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20260713a/Inkeys20260713a-Arm64.zip",
-            "hash": "584b08c6b8af12e8a2c0966c9d39a42cc30d62ea0265629434b525c079ec426e",
+            "url": "https://github.com/Alan-CRL/Inkeys/releases/download/20261109a/Inkeys3.0.0-20261109a-arm64.zip",
+            "hash": "a1c98f7ae22a11ef3e36ca5436963e17c5fedbb705f287ace17188b1ebac320f",
             "extract_dir": "InkeysArm64"
         }
     },
@@ -34,19 +34,20 @@
         "ScreenShot"
     ],
     "checkver": {
-        "github": "https://github.com/Alan-CRL/Inkeys",
-        "regex": "/Alan-CRL/Inkeys/releases/tag/([\\d\\w]+)"
+        "url": "https://api.github.com/repos/Alan-CRL/Inkeys/releases/latest",
+        "jsonpath": "$.assets[*].browser_download_url",
+        "regex": "/download/[^/]+/Inkeys(?<pkg>[\\d.]+)-([\\w]+)-x64\\.zip"
     },
     "autoupdate": {
         "architecture": {
             "32bit": {
-                "url": "https://github.com/Alan-CRL/Inkeys/releases/download/$version/Inkeys$version-x86.zip"
+                "url": "https://github.com/Alan-CRL/Inkeys/releases/download/$version/Inkeys$matchPkg-$version-x86.zip"
             },
             "64bit": {
-                "url": "https://github.com/Alan-CRL/Inkeys/releases/download/$version/Inkeys$version-x64.zip"
+                "url": "https://github.com/Alan-CRL/Inkeys/releases/download/$version/Inkeys$matchPkg-$version-x64.zip"
             },
             "arm64": {
-                "url": "https://github.com/Alan-CRL/Inkeys/releases/download/$version/Inkeys$version-Arm64.zip"
+                "url": "https://github.com/Alan-CRL/Inkeys/releases/download/$version/Inkeys$matchPkg-$version-Arm64.zip"
             }
         }
     }

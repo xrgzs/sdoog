@@ -17,17 +17,13 @@
         ]
     },
     "checkver": {
-        "regex": "(?<url>https://downloadmirror.intel.com/.*/gfx_win_(?<intelver>.*).exe)",
+        "regex": "(?<url>https://downloadmirror\\.intel\\.com/\\d+/gfx_win_(?<intelver>[\\d.]+)\\.exe)",
         "replace": "31.0.${intelver}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "$matchUrl#/dl.7z",
-                "hash": {
-                    "url": "https://www.intel.com/content/www/us/en/download/776137/intel-7th-10th-gen-processor-graphics-windows.html",
-                    "regex": "SHA256: ([a-fA-F0-9]{64})"
-                }
+                "url": "$matchUrl#/dl.7z"
             }
         }
     }
