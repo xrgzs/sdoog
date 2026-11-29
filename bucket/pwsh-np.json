@@ -1,4 +1,5 @@
 {
+    "##": "32bit: 上游 v7.6.9+ 的 win-x86.msi 资产已损坏（下载得到 2003 字节的 Azure BlockList XML），故固定为 v7.6.8。",
     "version": "7.6.10",
     "description": "PowerShell 是一种跨平台的任务自动化解决方案，由命令行 shell、脚本语言和配置管理框架组成。",
     "homepage": "https://github.com/PowerShell/PowerShell",
@@ -9,8 +10,8 @@
             "hash": "7d8daea48b450d4d62fcd1ac4d6faa7ac2db5e11aba5061ee81b7496adca8c07"
         },
         "32bit": {
-            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-x86.msi#/installer.exe",
-            "hash": "11effd627102455791c22bc06528633c775803f91fea295f96fa6386e7e881a6"
+            "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.8/PowerShell-7.6.8-win-x86.msi#/installer.exe",
+            "hash": "b07c708f79ceff374f29f25010f4c51c0c6225c1c9f02175784e11574b6dff8a"
         },
         "arm64": {
             "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.10/PowerShell-7.6.10-win-arm64.msi#/installer.exe",
@@ -35,7 +36,7 @@
                 "url": "https://github.com/PowerShell/PowerShell/releases/download/v$version/PowerShell-$version-win-x64.msi#/installer.exe"
             },
             "32bit": {
-                "url": "https://github.com/PowerShell/PowerShell/releases/download/v$version/PowerShell-$version-win-x86.msi#/installer.exe"
+                "url": "https://github.com/PowerShell/PowerShell/releases/download/v7.6.8/PowerShell-7.6.8-win-x86.msi#/installer.exe"
             },
             "arm64": {
                 "url": "https://github.com/PowerShell/PowerShell/releases/download/v$version/PowerShell-$version-win-arm64.msi#/installer.exe"
