@@ -1,5 +1,5 @@
 {
-    "version": "2.2.3",
+    "version": "2.2.3.123",
     "description": "创新的文件传输工具",
     "homepage": "https://flix.center/",
     "license": "Freeware",
@@ -29,13 +29,14 @@
         "Remove-EmptyDirectory \"$env:APPDATA\\com.ifreedomer\""
     ],
     "checkver": {
-        "url": "https://www.puresys.net/9554.html",
-        "regex": "v([\\d.]+) 绿色版[\\s\\S]*https://gitcode.com/(?<sharekey>.+?\\.zip)"
+        "url": "https://api.gitcode.com/api/v5/repos/weixin_42717364/image/releases",
+        "regex": "(?<url>https://gitcode\\.com/weixin_42717364/image/releases/download/[^\"]*Flix-Windows-(?<ver>[\\d.]+)-portable\\.zip)",
+        "replace": "${ver}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://gitcode.com/$matchSharekey#/dl.zip"
+                "url": "$matchUrl#/dl.zip"
             }
         }
     }

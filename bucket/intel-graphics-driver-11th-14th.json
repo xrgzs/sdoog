@@ -23,11 +23,7 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "$matchUrl#/dl.7z",
-                "hash": {
-                    "url": "https://www.intel.com/content/www/us/en/download/864990/intel-11th-14th-gen-processor-graphics-windows.html",
-                    "regex": "SHA256: ([a-fA-F0-9]{64})"
-                }
+                "url": "$matchUrl#/dl.7z"
             }
         }
     }
