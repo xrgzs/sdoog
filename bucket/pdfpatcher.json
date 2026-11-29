@@ -19,7 +19,7 @@
     "persist": "AppConfig.json",
     "checkver": {
         "url": "https://api.github.com/repos/wmjordan/PDFPatcher/releases/latest",
-        "jsonpath": "$.assets.browser_download_url",
+        "jsonpath": "$.assets[*].browser_download_url",
         "regex": "download/v([\\d.]+)(-\\w+)?/PDFPatcher.([\\d.]+)(\\d+)\\.7z",
         "replace": "${3}${4}"
     },

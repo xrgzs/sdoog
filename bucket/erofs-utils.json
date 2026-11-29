@@ -1,5 +1,5 @@
 {
-    "version": "1.8.10-251217",
+    "version": "1.9.4-261112",
     "description": "A tool for extracting erofs images implemented using erofs-utils",
     "homepage": "https://github.com/sekaiacg/erofs-utils",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sekaiacg/erofs-utils/releases/download/v1.8.10-251217/erofs-utils-v1.8.10-gee46dd74-251217-Cygwin_x86_64.zip",
-            "hash": "b6a24de0cfe49a95283cf306db1d158bdb63850e0687c8a8b0f4c4a540ba35ba"
+            "url": "https://github.com/sekaiacg/erofs-utils/releases/download/v1.9.4-261112/erofs-tools-v1.9.4-gf36cadb5-261112-Cygwin_x86_64.zip",
+            "hash": "6df4e2c29a1ad1dc681c4bb02c0f4ae3986a5090638b5e2ad246fbf59c272504"
         }
     },
     "bin": [
@@ -21,13 +21,13 @@
     "checkver": {
         "url": "https://api.github.com/repos/sekaiacg/erofs-utils/releases/latest",
         "jsonpath": "$.assets[*].browser_download_url",
-        "regex": "/erofs-utils-v([\\d.]+)-(\\w+)-(\\d+)-Cygwin_x86_64.zip",
-        "replace": "${1}-${3}"
+        "regex": "/erofs-tools-v([\\d.]+)-(?<sha>g\\w+)-(\\d+)-Cygwin_x86_64\\.zip",
+        "replace": "${1}-${2}"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/sekaiacg/erofs-utils/releases/download/v$version/erofs-utils-v$match1-$match2-$match3-Cygwin_x86_64.zip"
+                "url": "https://github.com/sekaiacg/erofs-utils/releases/download/v$version/erofs-tools-v$match1-$matchSha-$match2-Cygwin_x86_64.zip"
             }
         }
     }

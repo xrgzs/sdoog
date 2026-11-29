@@ -169,8 +169,11 @@ function Get-WinGetInfo {
     } else {
         Write-Debug "WinGet Database has been loaded already, using cache data..."
     }
-    # 使用模糊匹配软件ID
-    $Info = $Global:WinGetDB | Where-Object { $_.id -like "*$Id*" } | Select-Object -First 1
+    # 优先精确匹配软件ID，避免模糊匹配到同系列的其他软件
+    $Info = $Global:WinGetDB | Where-Object { $_.id -eq $Id } | Select-Object -First 1
+    if (!$Info) {
+        $Info = $Global:WinGetDB | Where-Object { $_.id -like "*$Id*" } | Select-Object -First 1
+    }
     if (!$Info) {
         Write-Debug "Cannot find software info for $Id, please check your input."
         throw "Cannot find software info for $Id, please check your input."

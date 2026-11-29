@@ -36,9 +36,16 @@
         ]
     },
     "checkver": {
-        "url": "https://coral2.uc.cn/aggregation/quarkPcDownloadPackage?req_services=%5B%7B%22module%22%3A%22diamond%22%2C%22key%22%3A%22quark-pc-download-package%22%7D%5D&sceneCode=quark-pc-download-package&uc_param_str=dnfrpfbivessbtbmnilauputogpintnwmtsvcppcprsnnnchmicckp",
-        "jsonpath": "$.data[0].data.homePageDefaultLink",
-        "regex": "(?<url>^https?://.*QuarkPC_V([\\d.]+).*\\.exe$)"
+        "script": [
+            "$req = [System.Net.WebRequest]::Create('https://download.quark.cn/download/quarkpc?platform=pc&ch=pcquark@homepage_oficial')",
+            "$req.AllowAutoRedirect = $false",
+            "$req.UserAgent = Get-UserAgent",
+            "$resp = $req.GetResponse()",
+            "$loc = $resp.Headers['Location']",
+            "$resp.Close()",
+            "return $loc"
+        ],
+        "regex": "(?<url>https://[^\\s\"]+QuarkPC_V([\\d.]+)[^\\s\"]+\\.exe)"
     },
     "autoupdate": {
         "url": "$matchUrl"

@@ -1,19 +1,19 @@
 {
     "homepage": "https://music.163.com/",
     "description": "The official NetEase Cloud Music client.",
-    "version": "3.1.42.205594",
+    "version": "3.1.44.205670",
     "license": {
         "identifier": "EULA",
         "url": "https://music.163.com/html/web2/service.html"
     },
     "architecture": {
         "64bit": {
-            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.42.205594_64.exe#/dl.7z",
-            "hash": "1465ba07c9ae61fd4cc71c3bf5a3a38dfeb46dfbf54596de201adab37ccecede"
+            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.44.205670_64.exe#/dl.7z",
+            "hash": "33bca136782e4f442220f875df856cac06fba2031fbe741663da0d0a807cda03"
         },
         "32bit": {
-            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.42.205594_32.exe#/dl.7z",
-            "hash": "5d7d09a5ec6d66f97e3332dc6bcacb78adbd35f69fae45e0fd2fe25860ab500e"
+            "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.44.205670_32.exe#/dl.7z",
+            "hash": "76a9326ac40aec9020f9c888e29edcbc881fbeaa42cee81d06d6aaab03dafbd6"
         }
     },
     "installer": {
