@@ -1,13 +1,13 @@
 {
-    "version": "7.5.2.1067",
+    "version": "7.5.5.1078",
     "description": "夸克浏览器学习、工作、生活的高效拍档",
     "homepage": "https://www.quark.cn/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://broccoli.uc.cn/apps/quark_icloud_pay/routes/service_help"
     },
-    "url": "https://umcdn.quark.cn/download/37212/quarkpc/pcquark@homepage_oficial/QuarkPC_V7.5.2.1067_pc_pf30002_(zh-cn)_release_(Build3300784-1000-x64).exe",
-    "hash": "69430cd62fa5a57fa4483bf5dde1bf8f0a4d518a6f8ef484ecef8c360c2f291f",
+    "url": "https://umcdn.quark.cn/download/37212/quarkpc/pcquark@homepage_oficial/QuarkPC_V7.5.5.1078_pc_pf30002_(zh-cn)_release_(Build3316840-1000-x64).exe",
+    "hash": "abf1894248f48b59589a57753fc1d78f3674aeed401d8eade81151c4b8a9c0df",
     "innosetup": true,
     "shortcuts": [
         [
