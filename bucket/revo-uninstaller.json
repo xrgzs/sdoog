@@ -1,12 +1,12 @@
 {
-    "version": "v5.5.2",
+    "version": "v5.5.6",
     "description": "Revo Uninstaller中文版是一款专业的软件卸载工具的系统清理工具，这款Revo卸载器卸载软件功能包括了：猎人模式，安装追踪程序，强制卸载扫描分析，启动项管理器，垃圾文件清理，使用痕迹清理，浏览器扩展管理等。",
     "homepage": "https://www.423down.com/8544.html",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://api.xrgzs.top/sdlp/lanzou/?url=https://www.lanzoui.com/ip89n3z27mje&type=down#/dl.7z",
-            "hash": "7a6dd708bc64c5b465696c1a2488c5b1b6fad2d77e99afc7fce82f1b4c6393c9"
+            "url": "https://api.xrgzs.top/sdlp/lanzou/?url=https://www.lanzoui.com/inuo74i0ut6d&type=down#/dl.7z",
+            "hash": "66c715d4be2651d245f55d419ea2f2ab1d0c44ebb56e38dacd6122efd3f94f62"
         }
     },
     "shortcuts": [
