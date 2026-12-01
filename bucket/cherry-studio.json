@@ -1,5 +1,5 @@
 {
-    "version": "2.2.5",
+    "version": "2.2.6",
     "description": "🍒 Cherry Studio is a desktop client that supports for multiple LLM providers.",
     "homepage": "https://cherry-ai.com/",
     "license": {
@@ -8,13 +8,13 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-x64-setup.exe#/dl.7z",
-            "hash": "sha512:89ec61dc8f0f4ef57be6acde838644ef4fc179e0aaa43e7282dd591d0d13814821335e5f7a36d5f246ae2129931a93d59f6da17f0e04382cbba3078b351381b0",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-x64-setup.exe#/dl.7z",
+            "hash": "sha512:1f3be9d3e6f82736211625f01e6f357114e28da5a0151d28b132b4ba308433b2e2cf0d9a44e65b192101e5aee83e9d4fb95fa9222f78483ac206cb6dc1d417fe",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         },
         "arm64": {
-            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.5/Cherry-Studio-2.2.5-win-arm64-setup.exe#/dl.7z",
-            "hash": "77e54ba5722cd8598dc1b95ea24ae8437bf47cd6b3b30c3e54d87a6526129d88",
+            "url": "https://github.com/CherryHQ/cherry-studio/releases/download/v2.2.6/Cherry-Studio-2.2.6-win-arm64-setup.exe#/dl.7z",
+            "hash": "21460d5052e08be5fbdcd1a0c15a5a156a11052f94dfa559234ea0dfadc2164f",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\""
         }
     },
