@@ -1,5 +1,5 @@
 {
-    "version": "64.0.0",
+    "version": "65.0.1",
     "description": "KMS Activator中文版是一款简洁高效的KMS/OEM智能激活工具，适用所有Windows,Office版本，无需联网即可一键激活，支持UEFI的KMS激活工具。KMS服务是微软对Windows,Office等产品的批量许可服务，利用KMS可以激活局域网内的产品。该工具利用KMS机制在系统搭建KMS服务器，从而实现在线或离线激活。",
     "homepage": "https://github.com/zbezj/HEU_KMS_Activator",
     "license": "Freeware",
@@ -30,17 +30,17 @@
         "",
         "注：Defender会误报威胁，需要提前加入排除！"
     ],
-    "url": "https://github.com/zbezj/HEU_KMS_Activator/releases/download/64.0.0/HEU_KMS_Activator_v64.0.0.rar#/dl.7z",
-    "hash": "7e4f770fcf41ef71c6c20949b818193e16c76e68c664571a6316b4b8d22832e5",
+    "url": "https://github.com/zbezj/HEU_KMS_Activator/releases/download/65.0.1/HEU_KMS_Activator_v65.0.1.rar#/dl.7z",
+    "hash": "cc75c6a39a5a89275d00b834b1441ef2c5d5ba83f2a1930f27318df8bc7396b3",
     "bin": [
         [
-            "HEU_KMS_Activator_v64.0.0.exe",
+            "HEU_KMS_Activator_v65.0.1.exe",
             "HEU_KMS_Activator"
         ]
     ],
     "shortcuts": [
         [
-            "HEU_KMS_Activator_v64.0.0.exe",
+            "HEU_KMS_Activator_v65.0.1.exe",
             "HEU KMS Activator"
         ]
     ],
