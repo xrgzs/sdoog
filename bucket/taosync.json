@@ -1,5 +1,5 @@
 {
-    "version": "0.5.3",
+    "version": "0.5.4",
     "description": "TaoSync是一个适用于AList V3的自动化同步工具/sync for alist",
     "homepage": "https://github.com/dr34m-cn/taosync",
     "license": "AGPL-3.0-only",
@@ -9,8 +9,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/dr34m-cn/taosync/releases/download/v0.5.3/taoSync-v0.5.3-windows-amd64.zip",
-            "hash": "a44986eb8100692a64b4c8e4392e489644bad365272b561dd9f2c32fea764ac0"
+            "url": "https://github.com/dr34m-cn/taosync/releases/download/v0.5.4/taoSync-v0.5.4-windows-amd64.zip",
+            "hash": "9ac656b2e848666a3cfdff992f97aa65747a49b9d0506b66001adfdbc7351891"
         }
     },
     "bin": "taoSync.exe",
