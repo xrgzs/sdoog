@@ -1,16 +1,16 @@
 {
-    "version": "0.5.9",
+    "version": "0.5.10",
     "description": "A Flutter-based cross-platform Clash GUI client",
     "homepage": "https://github.com/pluralplay/FlClashX",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.9/FlClashX-windows-amd64.zip",
-            "hash": "fc1d99e015a207a4329dec25f1b445c8ac88c8a0847e2f300380f5865cf6d012"
+            "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.10/FlClashX-windows-amd64.zip",
+            "hash": "e1abc20abd22176afa52656888d9a47afa682befbe84cb1a9f802d7de1ffb356"
         },
         "arm64": {
-            "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.9/FlClashX-windows-arm64.zip",
-            "hash": "ce17800710790549039eff03648ee0437e73105d4c1b4966aa014a0ea533b35e"
+            "url": "https://github.com/pluralplay/FlClashX/releases/download/v0.5.10/FlClashX-windows-arm64.zip",
+            "hash": "00da309e98598b0570ad09acc41403aa41ff2eb1bb0ab59c6abfc17a4d3f9cf0"
         }
     },
     "shortcuts": [
