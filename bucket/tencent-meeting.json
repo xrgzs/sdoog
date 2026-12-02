@@ -1,5 +1,5 @@
 {
-    "version": "3.49.1.410",
+    "version": "3.49.3.407",
     "description": "腾讯会议是一款支持多场景、多平台、高清流畅的在线会议软件，为全球220+国家及地区的用户提供安全可靠的会议服务。",
     "homepage": "https://meeting.tencent.com",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "32bit": {
-            "url": "https://updatecdn.meeting.qq.com/cos/3ba717fe6c62a37638dca9f54e21c9d8/TencentMeeting_0300000000_3.49.1.410.publish.officialwebsite.exe#/dl.7z",
-            "hash": "md5:3ba717fe6c62a37638dca9f54e21c9d8"
+            "url": "https://updatecdn.meeting.qq.com/cos/7ae306d2309553a224789900caf70383/TencentMeeting_0300000000_3.49.3.407.publish.officialwebsite.exe#/dl.7z",
+            "hash": "md5:7ae306d2309553a224789900caf70383"
         },
         "64bit": {
-            "url": "https://updatecdn.meeting.qq.com/cos/b23c1f5388a251ca939d93afe30bf946/TencentMeeting_0300000000_3.49.1.410_x86_64.publish.officialwebsite.exe#/dl.7z",
-            "hash": "md5:b23c1f5388a251ca939d93afe30bf946"
+            "url": "https://updatecdn.meeting.qq.com/cos/54c9b40e6f96de55a1773574d6e8804b/TencentMeeting_0300000000_3.49.3.407_x86_64.publish.officialwebsite.exe#/dl.7z",
+            "hash": "md5:54c9b40e6f96de55a1773574d6e8804b"
         }
     },
     "shortcuts": [
