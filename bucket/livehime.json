@@ -1,12 +1,12 @@
 {
-    "version": "8.17.0.11393",
+    "version": "8.17.1.11402",
     "description": "哔哩哔哩直播辅助工具",
     "homepage": "https://live.bilibili.com/liveHime",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://dl.hdslb.com/bili/bililive/win/Livehime-Win-beta-8.17.0.11393-x64.exe",
-            "hash": "md5:2dab815b11c57149ab36868ee79b5f84"
+            "url": "https://dl.hdslb.com/bili/bililive/win/Livehime-Win-beta-8.17.1.11402-x64.exe",
+            "hash": "md5:49c0b0d14b8316113925d85b41043bd6"
         }
     },
     "innosetup": true,
