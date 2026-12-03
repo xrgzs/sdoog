@@ -1,38 +1,38 @@
 {
-    "version": "16.0.3",
+    "version": "17.0.2",
     "description": "功能强大的专业文本编辑器和十六进制编辑器",
     "homepage": "https://www.sweetscape.com/010editor/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.sweetscape.com/010editor/manual/License.htm"
     },
-    "url": "https://list.xrgzs.top/d/pxy/Software/010%20Editor/010EditorWin64Portable16.0.3.7z",
-    "hash": "7533083f8efcd6a110d16df4ad3b50c2ecffdc2deacf3419d839f2a34f2bae72",
+    "url": "https://list.xrgzs.top/d/pxy/Software/010%20Editor/010Editor-v17.0.2-x64-Chs.7z",
+    "hash": "f4fad5f793c603aff00999c395043a38e93cced66286af35586c0e03a1f046a7",
+    "extract_dir": "010Editor",
     "bin": [
         [
-            "AppData\\010Editor.exe",
+            "010Editor.exe",
             "010editor"
         ]
     ],
     "shortcuts": [
         [
-            "AppData\\010Editor.exe",
+            "010Editor.exe",
             "010 Editor"
         ]
     ],
     "persist": [
-        "AppData\\Config",
-        "AppData\\Data",
-        "AppData\\Plugins",
+        "Config",
+        "Data",
+        "Plugins",
         "010 Scripts",
-        "010 Templates",
-        "AppData\\Temp"
+        "010 Templates"
     ],
     "checkver": {
         "url": "https://list.xrgzs.top/d/pxy/Software/010%20Editor/Version.txt",
         "regex": "(\\d+\\.[\\d.]+)"
     },
     "autoupdate": {
-        "url": "https://list.xrgzs.top/d/pxy/Software/010%20Editor/010EditorWin64Portable$version.7z"
+        "url": "https://list.xrgzs.top/d/pxy/Software/010%20Editor/010Editor-v$version-x64-Chs.7z"
     }
 }
