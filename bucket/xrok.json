@@ -1,10 +1,10 @@
 {
     "description": "潇然一键装机助理，让人人都成电脑系统装机大师",
-    "version": "6.26.11.28",
+    "version": "6.26.12.5",
     "homepage": "https://www.xrgzs.top/xrok",
     "license": "Freeware",
     "url": "https://list.xrgzs.top/d/pxy/Xiaoran%20Studio/Onekey/PE/HotPE/XROK.HPM#/dl.7z",
-    "hash": "ace2d0537c0f9739c011bdcc167f510e91786f48e3f4e915ac8408f01194e45b",
+    "hash": "2a684eeedb1bd65b336f93768eec088bdfe1172cab3286ed77aee2cd18af72f4",
     "bin": [
         [
             "UjyQii.exe",
