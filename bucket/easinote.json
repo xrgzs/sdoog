@@ -1,11 +1,11 @@
 {
-    "version": "5.2.4.12230",
+    "version": "5.2.4.12240",
     "description": "为互动教学而生",
     "homepage": "https://easinote.seewo.com/",
     "license": "Proprietary",
-    "url": "https://imlizhi-store-https.seewo.com/EasiNote5_5.2.4.12230(20261124161412).exe#/dl.7z",
-    "hash": "9d1ad1a049e9316cfed8e83b557885ed27df7925dfa80a847ca145591e905684",
-    "extract_dir": "EasiNote5_5.2.4.12230",
+    "url": "https://imlizhi-store-https.seewo.com/EasiNote5_5.2.4.12240(20261204114736).exe#/dl.7z",
+    "hash": "e66f7d2d8da8b26d8c6b3a131803ae3b15f6a0d4a2b36cf7da7bbc3759a1dd21",
+    "extract_dir": "EasiNote5_5.2.4.12240",
     "shortcuts": [
         [
             "Main\\EasiNote.exe",
