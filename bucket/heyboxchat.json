@@ -1,15 +1,15 @@
 {
-    "version": "1.63.0",
+    "version": "1.64.0",
     "description": "黑盒语音，玩家开黑大本营",
     "homepage": "https://chat.xiaoheihe.cn/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://macc.max-c.com/chat/pc/chat_installer_x64_new_1.63.0.1590.exe#/dl.7z",
-            "hash": "4a8d96e976bdd5ab6eb60a6c11b4d08612a5ccf900e1577b06a735142b29fffe"
+            "url": "https://macc.max-c.com/chat/pc/chat_installer_x64_new_1.64.0.1602.exe#/dl.7z",
+            "hash": "1e6b653a2016bc12f8596fae2e56b7c277af5cae48c436046d373c3578a0372c"
         }
     },
-    "extract_dir": "1.63.0",
+    "extract_dir": "1.64.0",
     "shortcuts": [
         [
             "HeyboxChat.exe",
