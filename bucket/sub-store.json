@@ -1,10 +1,10 @@
 {
-    "version": "2.44.38",
+    "version": "2.44.39",
     "description": "Advanced Subscription Manager",
     "homepage": "https://github.com/sub-store-org/Sub-Store",
     "license": "AGPL-3.0 license",
-    "url": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.38/sub-store.bundle.js",
-    "hash": "fc2caec0d5c04c6e8e53df83b46d487a23b7b37f8c4ddb7e0d0b4fbccef60c92",
+    "url": "https://github.com/sub-store-org/Sub-Store/releases/download/2.44.39/sub-store.bundle.js",
+    "hash": "38bec603efbbffe8cdcf097317a2d1a9646a9a8535d1ff00e1ddd4798f7cef80",
     "suggest": {
         "nodejs-lts": "nodejs-lts"
     },
