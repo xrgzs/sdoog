@@ -1,12 +1,12 @@
 {
-    "version": "31.0.101.7092",
+    "version": "31.0.101.7095",
     "description": "Intel® Graphics Driver for 11th-14th Gen Intel® Core™ Processor Graphics.",
     "homepage": "https://www.intel.com/content/www/us/en/download/864990/intel-11th-14th-gen-processor-graphics-windows.html",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://downloadmirror.intel.com/929468/gfx_win_101.7092.exe#/dl.7z",
-            "hash": "9643cc60a899ceadf65df2ec80c17cdb69daeb41cdb2c9ccde0d214a79f968f8"
+            "url": "https://downloadmirror.intel.com/934571/gfx_win_101.7095.exe#/dl.7z",
+            "hash": "9c7f45dd12cbe525c7f2652a1bbf133edd3012d2e04000ab38394b35f1b6c635"
         }
     },
     "extract_to": "installer",
