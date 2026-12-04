@@ -1,13 +1,13 @@
 {
-    "version": "8.40-x64",
+    "version": "8.50-x64",
     "description": "AIDA64（原EVEREST）是一款综合性的系统硬件检测工具，号称最权威的电脑硬件检测，监控与测试软件。",
     "homepage": "https://www.423down.com/887.html",
     "license": {
         "identifier": "Shareware",
         "url": "https://www.aida64.com/licensing"
     },
-    "url": "https://api.xrgzs.top/sdlp/lanzou/?url=https://www.lanzoui.com/iSXDG48nf7tc&type=down#/AIDA64-Extreme-Lite.exe",
-    "hash": "a720dc66d7abb27f0b98ca6e1751569a4dc90d412ba7f49f07816f934a39d06d",
+    "url": "https://api.xrgzs.top/sdlp/lanzou/?url=https://www.lanzoui.com/iXyCF4i5ja1i&type=down#/AIDA64-Extreme-Lite.exe",
+    "hash": "25f13fc6c13aad0372696f4b0a8c8613aaf0ebee195b726047276218df60f9f1",
     "shortcuts": [
         [
             "AIDA64-Extreme-Lite.exe",
