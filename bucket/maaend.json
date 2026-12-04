@@ -1,16 +1,16 @@
 {
-    "version": "3.3.0",
+    "version": "3.4.0",
     "description": "MaaEnd（终末地小助手）- 明日方舟：终末地全自动辅助工具",
     "homepage": "https://github.com/maaend/maaend",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/maaend/maaend/releases/download/v3.3.0/MaaEnd-win-x86_64-v3.3.0.zip",
-            "hash": "49ad07ec0af93b8f5e8561ef9aa4568c95596bce3d5a8242187890da5ef6113e"
+            "url": "https://github.com/maaend/maaend/releases/download/v3.4.0/MaaEnd-win-x86_64-v3.4.0.zip",
+            "hash": "05c90c36a183e9fd80f6c01942ed00507b5666ccc7cee7d17a9ae82a495fb3c2"
         },
         "arm64": {
-            "url": "https://github.com/maaend/maaend/releases/download/v3.3.0/MaaEnd-win-aarch64-v3.3.0.zip",
-            "hash": "72fb5965edcb0b82641bdcd1efdfb326d5f7be44236c298d15d105d06545d5a7"
+            "url": "https://github.com/maaend/maaend/releases/download/v3.4.0/MaaEnd-win-aarch64-v3.4.0.zip",
+            "hash": "67590320e3196b7d80c3c240d7df6fb30dbe4a54ec7767ca05a2c6762b64a0d1"
         }
     },
     "pre_install": [
