@@ -1,18 +1,18 @@
 {
-    "version": "5.2.1",
+    "version": "5.3.0",
     "description": "go-musicfox 是用 Go 写的又一款网易云音乐命令行客户端，支持各种音质级别、UnblockNeteaseMusic、Last.fm、MPRIS 和 macOS 交互响应（睡眠暂停、蓝牙耳机连接断开响应和菜单栏控制等）等功能特性。.",
     "homepage": "https://github.com/go-musicfox/go-musicfox",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.2.1/go-musicfox_5.2.1_windows_amd64.zip",
-            "hash": "a5026d3ba6c50b09bcad4f6cfb3cd6d47f4bf8ebad3da20bf2f803272bf0ac51",
-            "extract_dir": "go-musicfox_5.2.1_windows_amd64"
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.0/go-musicfox_5.3.0_windows_amd64.zip",
+            "hash": "bae7401e537035ae512b0ed04f6376f2105641172dee9764cfca52d06ed67da8",
+            "extract_dir": "go-musicfox_5.3.0_windows_amd64"
         },
         "arm64": {
-            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.2.1/go-musicfox_5.2.1_windows_arm64.zip",
-            "hash": "b20172fc61474d06e7a622851f9a7cce7c9122c214ca0bc1b68586ef2e54317e",
-            "extract_dir": "go-musicfox_5.2.1_windows_arm64"
+            "url": "https://github.com/go-musicfox/go-musicfox/releases/download/v5.3.0/go-musicfox_5.3.0_windows_arm64.zip",
+            "hash": "530b5d2108cff9f1015c23743d643533da7a7ba2ed79a52c9d6c52343bafcc7e",
+            "extract_dir": "go-musicfox_5.3.0_windows_arm64"
         }
     },
     "bin": "musicfox.exe",
