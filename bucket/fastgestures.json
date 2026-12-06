@@ -1,16 +1,16 @@
 {
-    "version": "2.2.78",
+    "version": "2.2.79",
     "description": "鼠标/触控板/屏系统全局手势",
     "license": "Freeware",
     "homepage": "https://github.com/zhaokeli/FastGestures",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zhaokeli/FastGestures/releases/download/2.2.78/FastGestures-Green-v2.2.78_x64.zip",
-            "hash": "c0baf7d5f10cad525033ebd886ba272acbd8cd8b9212062b0fdfee774ae5cfeb"
+            "url": "https://github.com/zhaokeli/FastGestures/releases/download/2.2.79/FastGestures-Green-v2.2.79_x64.zip",
+            "hash": "19920ae5287457005c5e97936a41cb9e1d888944da2fc1d234c35dc5a0bdc226"
         },
         "32bit": {
-            "url": "https://github.com/zhaokeli/FastGestures/releases/download/2.2.78/FastGestures-Green-v2.2.78_x64.zip",
-            "hash": "c0baf7d5f10cad525033ebd886ba272acbd8cd8b9212062b0fdfee774ae5cfeb"
+            "url": "https://github.com/zhaokeli/FastGestures/releases/download/2.2.79/FastGestures-Green-v2.2.79_x64.zip",
+            "hash": "19920ae5287457005c5e97936a41cb9e1d888944da2fc1d234c35dc5a0bdc226"
         }
     },
     "shortcuts": [
