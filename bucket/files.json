@@ -1,10 +1,10 @@
 {
-    "version": "4.3.0.0",
+    "version": "4.4.0.0",
     "homepage": "https://files.community/",
     "description": "A modern file manager that helps users organize their files and folders.",
     "license": "MIT",
-    "url": "https://cdn.files.community/files/stable/Files.Package_4.3.0.0_Test/Files.Package_4.3.0.0_x64_arm64.msixbundle#/dl.7z",
-    "hash": "385d6088856b0a47d5dd102c964908a0f8a70f64a8da0d670b4ecf0f1a4c50f9",
+    "url": "https://cdn.files.community/files/stable/Files.Package_4.4.0.0_Test/Files.Package_4.4.0.0_x64_arm64.msixbundle#/dl.7z",
+    "hash": "35e61d34901fbd861c2ed25dcda4d3bd519b4181ad934050ebc007cb50f4c4f0",
     "extract_to": "Deploy",
     "architecture": {
         "64bit": {
