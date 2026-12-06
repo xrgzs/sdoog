@@ -1,10 +1,10 @@
 {
-    "version": "2605.7.2",
+    "version": "2611.7.3",
     "description": "Modules for running NixOS on the Windows Subsystem for Linux",
     "homepage": "https://github.com/nix-community/NixOS-WSL",
     "license": "Apache-2.0",
-    "url": "https://github.com/nix-community/NixOS-WSL/releases/download/2605.7.2/nixos.wsl",
-    "hash": "e7180ad555fdcb8e1e057e2ef056de467603a5e502ff8531053738371be3f6b9",
+    "url": "https://github.com/nix-community/NixOS-WSL/releases/download/2611.7.3/nixos.wsl",
+    "hash": "f82eb19021d8c5811a485691a41285565f3e901a7446ba4696d79492e86e72c9",
     "notes": [
         "Call `wsl -d NixOS` to start NixOS.",
         "After the initial installation, you need to update your channels once, to be able to use `nixos-rebuild`:",
