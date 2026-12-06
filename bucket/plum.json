@@ -1,17 +1,17 @@
 {
-    "version": "2026.11.29.1f43b59",
+    "version": "2026.12.06.18a4dcd",
     "homepage": "https://github.com/rime/plum",
     "description": "東風破 /plum/: Rime configuration manager and input schema repository",
     "license": "LGPL-3.0-or-later",
-    "url": "https://github.com/rime/plum/archive/1f43b594c48c981400c070d54e83c91adff75dda.zip",
-    "hash": "d3dafe45e727c2f40dc18569b77e3610cecc48ffa4789600b23970ba6567bba9",
+    "url": "https://github.com/rime/plum/archive/18a4dcde86b19ddf00af2035164c423ab6735972.zip",
+    "hash": "34d80cecb8c728b467b061f3bf06d225244d8749107e69f58b5cec86bcccb346",
     "notes": [
         "plum 方案安装脚本已添加shims，只需在任意目录运行：'rime-install'即可",
         "",
         "常用方案：'iDvel/rime-ice'、'Mintimate/oh-my-rime'"
     ],
     "depends": "weasel",
-    "extract_dir": "plum-1f43b594c48c981400c070d54e83c91adff75dda",
+    "extract_dir": "plum-18a4dcde86b19ddf00af2035164c423ab6735972",
     "persist": "package",
     "bin": "rime-install.bat",
     "post_install": [
