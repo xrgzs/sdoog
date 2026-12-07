@@ -1,10 +1,10 @@
 {
-    "version": "2026.12.02.ee5051a",
+    "version": "2026.12.06.7260450",
     "description": "{bash,zsh,fish,powershell,nushell}-completions for 1000+ commands.",
     "homepage": "https://github.com/sigoden/argc-completions",
     "license": "MIT",
-    "url": "https://github.com/sigoden/argc-completions/archive/ee5051aa6592f80b36f73c5d8a06ca5d70181be2.zip",
-    "hash": "70a5f7f7f00f9d00b6fd94a6f1ff5d1739498412ab346f70a9e42055b7b7a485",
+    "url": "https://github.com/sigoden/argc-completions/archive/7260450129ace96c68c21edfc97ce9c324fef02e.zip",
+    "hash": "80ef4f4d66356dadb70b9bd6b641f00d6059ca597f51eaaf671d4788f9440e3c",
     "depends": [
         "git",
         "yq"
