@@ -1,12 +1,12 @@
 {
-    "version": "2.3.110868",
+    "version": "2.3.113839",
     "description": "Trae 是国内首个 AI IDE，深度理解中文开发场景。",
     "homepage": "https://www.trae.com.cn",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.110868/win32/TRAE_CN-Setup-x64.exe",
-            "hash": "fa97912ff4452f627b02f1492585151784f3ce9f1002994b1c707ca9b8259a0d",
+            "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.113839/win32/TRAE_CN-Setup-x64.exe",
+            "hash": "0a5ab84ec52148bbba45069e9dc2e7e44549b99cea802cefde0c12e5ce9196e0",
             "extract_dir": "{code_GetDestDir}"
         }
     },
