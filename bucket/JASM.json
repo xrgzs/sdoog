@@ -1,5 +1,5 @@
 {
-    "version": "2.30.0",
+    "version": "2.31.0",
     "description": "Just Another Skin Manager",
     "homepage": "https://github.com/Moonholder/JASM",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Moonholder/JASM/releases/download/v2.30.0/JASM_v2.30.0.7z",
-            "hash": "6f36d7af36128094c0be62447843be4da346e7920550f879eefbf7438d8167e2",
+            "url": "https://github.com/Moonholder/JASM/releases/download/v2.31.0/JASM_v2.31.0.7z",
+            "hash": "75a6f8b9ae2de5862117b4646a30e6324ef9fa8903bb485a5285dd8c69fc1feb",
             "extract_dir": "JASM"
         }
     },
