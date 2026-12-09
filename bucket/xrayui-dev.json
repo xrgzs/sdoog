@@ -1,5 +1,5 @@
 {
-    "version": "1.19",
+    "version": "2.0.0",
     "description": "Lightweight native Windows GUI client for Xray core, built with WinUI 3",
     "homepage": "https://github.com/PhoenixNil/XrayUI-dev",
     "license": "Apache-2.0",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PhoenixNil/XrayUI-dev/releases/download/1.19/XrayUI-win-x64.zip",
-            "hash": "c5617c0eb3457fb29a4042ad5601bb28b92ba4342932dc2621e47f23d29849f1"
+            "url": "https://github.com/PhoenixNil/XrayUI-dev/releases/download/2.0.0/XrayUI-win-x64.zip",
+            "hash": "4def80b9288d4d0ef5d3345ae53f24f35ea6a829a8b548152a146fe37c7514bb"
         },
         "arm64": {
-            "url": "https://github.com/PhoenixNil/XrayUI-dev/releases/download/1.19/XrayUI-win-arm64.zip",
-            "hash": "2425feb6cef016bac0af3ad48f00edd4a083736a3f155598924af866dca2afc2"
+            "url": "https://github.com/PhoenixNil/XrayUI-dev/releases/download/2.0.0/XrayUI-win-arm64.zip",
+            "hash": "52cd624d92b1be79ab2db656261e240cc23846cca34a86ba9dec2e707a63414f"
         }
     },
     "shortcuts": [
