@@ -1,13 +1,13 @@
 {
-    "version": "5.4.1.0",
+    "version": "5.5.0.0",
     "homepage": "https://www.todesk.com/",
     "description": "ToDesk远程桌面软件-免费安全流畅的远程连接电脑手机",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.todesk.com/licence.html"
     },
-    "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/ToDesk/ToDesk_5.4.1.0.exe#/dl.7z",
-    "hash": "ab4750b8ab135864a2cb33272dd4fcb9bda7abb0fc477dad04456868157a3c3a",
+    "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/ToDesk/ToDesk_5.5.0.0.exe#/dl.7z",
+    "hash": "6e513c0f4f484296a52bc7927b05ec43124e92a357829cf7616c4afebf2002d9",
     "shortcuts": [
         [
             "ToDesk.exe",
