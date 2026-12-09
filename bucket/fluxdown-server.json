@@ -1,5 +1,5 @@
 {
-    "version": "0.6.10",
+    "version": "0.6.11",
     "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
     "homepage": "https://fluxdown.zerx.dev/",
     "license": "AGPL-3.0-only",
@@ -8,14 +8,14 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-Server-0.6.10-windows-x64.zip",
-            "extract_dir": "fluxdown-server-0.6.10-windows-x64",
-            "hash": "2a4253c9f2846148756ef5fa6b99213d231fa2baa841e762fcddb53f5c9a9416"
+            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-Server-0.6.11-windows-x64.zip",
+            "extract_dir": "fluxdown-server-0.6.11-windows-x64",
+            "hash": "285bf785a1c825c6611dbfb2bbc5be4de5cd704fb4c141d65f6b9cacf5e7f098"
         },
         "arm64": {
-            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-Server-0.6.10-windows-arm64.zip",
-            "extract_dir": "fluxdown-server-0.6.10-windows-arm64",
-            "hash": "82b786a1ab6bdb2b0788ae9cd4682d5d188b1c2384b6df4d103e39e0e1e6369e"
+            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-Server-0.6.11-windows-arm64.zip",
+            "extract_dir": "fluxdown-server-0.6.11-windows-arm64",
+            "hash": "b532a1465a34e56aea6799d432ef52d31a3717b2f6a9bba754428de4d53cf949"
         }
     },
     "bin": "fluxdown-server.exe",
