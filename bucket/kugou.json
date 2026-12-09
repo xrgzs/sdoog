@@ -1,10 +1,10 @@
 {
-    "version": "20.1.61",
+    "version": "20.1.71",
     "description": "酷狗音乐，就是歌多",
     "homepage": "https://www.kugou.com/",
     "license": "Proprietary",
     "url": "http://api.xrgzs.top/sdlp/360baoku/?appid=72#/dl.7z",
-    "hash": "ae4fb143e5b39aeef6b792f25df5a77bbf8ada02bc8c63e98e57f534a940839c",
+    "hash": "16b8af30e37a38a7592357636e01f68f47a1cf902e58dcf4d41aad14d6c2ca45",
     "installer": {
         "script": [
             ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
