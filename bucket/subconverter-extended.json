@@ -1,13 +1,13 @@
 {
-    "version": "1.12.0",
+    "version": "1.13.0",
     "description": "An enhanced subscription conversion backend for proxy clients",
     "homepage": "https://github.com/Aethersailor/SubConverter-Extended",
     "license": "GPL-3.0-only",
     "notes": "Starts a web service at http://localhost:25500. The default configuration listens on all network interfaces; review its security settings before exposing it beyond your computer. The portable updater is removed for Scoop-managed installs.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Aethersailor/SubConverter-Extended/releases/download/v1.12.0/SubConverter-Extended-v1.12.0-windows-amd64.zip",
-            "hash": "5977a541b993fcd980aabf4c290ff6a910c1c27d32c09d5d94524ba0dfb6e253"
+            "url": "https://github.com/Aethersailor/SubConverter-Extended/releases/download/v1.13.0/SubConverter-Extended-v1.13.0-windows-amd64.zip",
+            "hash": "10e2bce9975b851722cb59f2f292e192a7183ad7f2017334ff02d64bf9ca2c56"
         }
     },
     "extract_dir": "SubConverter-Extended",
