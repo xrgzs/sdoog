@@ -23,9 +23,13 @@
         "    exit 1",
         "}",
         "info 'Enable Hyper-V Core for WSL2...'",
-        "Enable-WindowsOptionalFeature -FeatureName 'VirtualMachinePlatform' -All -Online -NoRestart -LimitAccess | Out-Null",
+        "if (!(Invoke-ExternalCommand 'dism.exe' -ArgumentList @('/Online', '/Enable-Feature', '/FeatureName:VirtualMachinePlatform', '/All', '/NoRestart', '/LimitAccess') -ContinueExitCodes @{ 3010 = 'Restart required' })) {",
+        "    throw 'Failed to enable VirtualMachinePlatform.'",
+        "}",
         "info 'Enable WSL1...'",
-        "Enable-WindowsOptionalFeature -FeatureName 'Microsoft-Windows-Subsystem-Linux' -All -Online -NoRestart -LimitAccess | Out-Null"
+        "if (!(Invoke-ExternalCommand 'dism.exe' -ArgumentList @('/Online', '/Enable-Feature', '/FeatureName:Microsoft-Windows-Subsystem-Linux', '/All', '/NoRestart', '/LimitAccess') -ContinueExitCodes @{ 3010 = 'Restart required' })) {",
+        "    throw 'Failed to enable Microsoft-Windows-Subsystem-Linux.'",
+        "}"
     ],
     "installer": {
         "script": [
