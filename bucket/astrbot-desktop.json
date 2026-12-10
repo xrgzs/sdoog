@@ -1,16 +1,16 @@
 {
-    "version": "4.30.3",
+    "version": "4.30.4",
     "description": "The desktop edition of AstrBot, designed for fast local installation and convenient access to ChatUI and plugins.",
     "homepage": "https://astrbot.app/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.3/AstrBot_4.30.3_windows_amd64_setup.exe#/dl.7z",
-            "hash": "c3f3550ea498c5e335a9a879bf192379b26ea2250d76a6f960dd862fb0755ae6"
+            "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.4/AstrBot_4.30.4_windows_amd64_setup.exe#/dl.7z",
+            "hash": "85f23e2259decf0e04532cd750f617598d3685cb5025ad2a6988f4a5567fe6e9"
         },
         "arm64": {
-            "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.3/AstrBot_4.30.3_windows_arm64_setup.exe#/dl.7z",
-            "hash": "9593692a69608fd16ba7b715125af5fa2f6f753378ebd9fd26acb7d7c2222ef1"
+            "url": "https://github.com/AstrBotDevs/AstrBot-desktop/releases/download/v4.30.4/AstrBot_4.30.4_windows_arm64_setup.exe#/dl.7z",
+            "hash": "3633dff90bec0cc0b47ab3b8905b19147b5a4f2f6c011572df6bb9907975d822"
         }
     },
     "shortcuts": [
