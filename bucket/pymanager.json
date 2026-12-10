@@ -1,13 +1,13 @@
 {
-    "version": "26.4",
+    "version": "26.5",
     "homepage": "https://www.python.org/downloads/latest/pymanager/",
     "description": "The Python Install Manager (for Windows)",
     "license": {
         "identifier": "PSF-2.0",
         "url": "https://opensource.org/licenses/Python-2.0"
     },
-    "url": "https://www.python.org/ftp/python/pymanager/python-manager-26.4.msi",
-    "hash": "ab8c6b8a484525b000e8e9453fde0ed6cdef762dd433622725696a8e1ef2df4e",
+    "url": "https://www.python.org/ftp/python/pymanager/python-manager-26.5.msi",
+    "hash": "6df62e8acfb84b6a2b5a6c4d19ff6fdafab7e63f346304e9a6caed3554b4995c",
     "extract_dir": "PFiles64\\PyManager",
     "env_add_path": ".",
     "installer": {
