@@ -1,12 +1,12 @@
 {
-    "version": "11.3.3.2",
+    "version": "11.3.3.5",
     "description": "雷神加速器-专线加速游戏，按分钟计费可暂停",
     "homepage": "https://www.leigod.com/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://update.leigod.com/soft/leigod/win/11.0.0.0/LeiGodSetup.11.3.3.2.exe#/dl.7z",
-            "hash": "a849b2839344e7827f93a13b4b425d7b15f1b67babac6d1fb68a63190ab84820"
+            "url": "https://update.leigod.com/soft/leigod/win/11.0.0.0/LeiGodSetup.11.3.3.5.exe#/dl.7z",
+            "hash": "075591254f8485f8353d263dc4802a5bb2ce6107116592946fb317f2fb1a0bc7"
         }
     },
     "shortcuts": [
