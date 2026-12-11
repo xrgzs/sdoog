@@ -13,7 +13,9 @@
     "installer": {
         "script": [
             ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
-            "New-PersistDirectory \"$env:APPDATA\\com.example.piliplus\" \"$persist_dir\\AppData\" -Migrate"
+            "Get-Process -Name 'pilinara' -ErrorAction SilentlyContinue | Stop-Process -Force",
+            "New-PersistDirectory \"$env:APPDATA\\com.example\\PiliNara\" \"$persist_dir\\AppData\" -Migrate",
+            "if (Test-Path \"$env:APPDATA\\com.example.piliplus\") { Remove-Junction \"$env:APPDATA\\com.example.piliplus\" }"
         ]
     },
     "shortcuts": [
@@ -26,7 +28,8 @@
         "$bucket = $install.bucket",
         ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
         "Stop-App",
-        "Remove-Junction \"$env:APPDATA\\com.example.piliplus\""
+        "if (Test-Path \"$env:APPDATA\\com.example\\PiliNara\") { Remove-Junction \"$env:APPDATA\\com.example\\PiliNara\" }",
+        "if (Test-Path \"$env:APPDATA\\com.example.piliplus\") { Remove-Junction \"$env:APPDATA\\com.example.piliplus\" }"
     ],
     "checkver": {
         "url": "https://api.github.com/repos/Starfallan/PiliNara/releases/latest",
