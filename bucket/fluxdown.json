@@ -1,5 +1,5 @@
 {
-    "version": "0.6.13",
+    "version": "0.6.14",
     "description": "Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。",
     "homepage": "https://fluxdown.zerx.dev/",
     "license": "AGPL-3.0-only",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-0.6.13-windows-x64-portable.zip",
-            "hash": "cbb000d7e0c5d48a1749c4f734d0b583b05f7d8177c4fe437fd20860b5dfe465"
+            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-0.6.14-windows-x64-portable.zip",
+            "hash": "41b22814015448ebfb18596d476003c43eca85c0006c85523155a9e4d1aeb78b"
         },
         "arm64": {
-            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-0.6.13-windows-arm64-portable.zip",
-            "hash": "802e96963e376ad42051929d833784df7a57d965069d148b021ae38046faadf5"
+            "url": "https://fluxdown.zerx.dev/api/download/FluxDown-0.6.14-windows-arm64-portable.zip",
+            "hash": "53f7af5b05aebdea707f6fde4d681f0072c646476ade94520796bd45b5bc18dd"
         }
     },
     "shortcuts": [
