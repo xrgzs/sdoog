@@ -1,10 +1,10 @@
 {
-    "version": "6.28.1123.0",
+    "version": "6.29.1212.0",
     "description": "获取商店应用 | 离线下载 Microsoft Store 商店应用",
     "homepage": "https://github.com/Gaoyifei1011/GetStoreApp",
     "license": "MIT",
-    "url": "https://github.com/Gaoyifei1011/GetStoreApp/releases/download/v6.28.1123.0/GetStoreAppNonStorePackage_6.28.1123.0_x86_x64_arm64.msixbundle#/dl.7z",
-    "hash": "b373a6e85b22bc53116ca4531c62db8acfaf43ad0d31cfb961cc3a65242942e4",
+    "url": "https://github.com/Gaoyifei1011/GetStoreApp/releases/download/v6.29.1212.0/GetStoreAppNonStorePackage_6.29.1212.0_x86_x64_arm64.msixbundle#/dl.7z",
+    "hash": "ebd0872c40c386855a7d7b68772f2c5065d1064ab6218da1bb881d10f653c49d",
     "extract_to": "Deploy",
     "architecture": {
         "32bit": {
