@@ -1,12 +1,12 @@
 {
-    "version": "32.0.101.9175",
+    "version": "32.0.101.9261",
     "description": "Intel® Graphics Driver for Intel® Arc™ A-Series Graphics, Intel® Iris® Xe Graphics, and Intel® Core™ Ultra Processors with Intel® Arc™ Graphics.",
     "homepage": "https://www.intel.com/content/www/us/en/download/785597/intel-arc-iris-xe-graphics-windows.html",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://downloadmirror.intel.com/932449/gfx_win_101.9175.exe#/dl.7z",
-            "hash": "707dfead0486e77b635eba606508eaa2fc9c972f6cca2484914dcfcfc906447d"
+            "url": "https://downloadmirror.intel.com/934965/gfx_win_101.9261.exe#/dl.7z",
+            "hash": "9159c0563512e5471a12aa0cc2b2c671840b176c69a6bcce1d91b3899dac5ca4"
         }
     },
     "extract_to": "installer",
