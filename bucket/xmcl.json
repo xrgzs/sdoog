@@ -1,16 +1,16 @@
 {
-    "version": "0.76.0",
+    "version": "0.77.0",
     "description": "X Minecraft Launcher (XMCL) 是一个便于你管理多种整合包、模组、资源包、光影包的现代化启动器。它还支持 Minecraft Forge、 Fabric、Quilt、CurseForge 和 Modrinth。",
     "homepage": "https://xmcl.app/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.76.0/xmcl-0.76.0-win32-x64.zip",
-            "hash": "13a84b562de80e586fc602d816894715243c97ff70a0c27e28b846e6c14c4258"
+            "url": "https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.0/xmcl-0.77.0-win32-x64.zip",
+            "hash": "ed8ef36005230e7518667380fd86261f3ab5e7fb91f384e55826805044f21d71"
         },
         "32bit": {
-            "url": "https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.76.0/xmcl-0.76.0-win32-ia32.zip",
-            "hash": "9aee0aa9f15e202c32660c3157ffa1a015997eb742c79e7f708b8c144e5a124f"
+            "url": "https://github.com/Voxelum/x-minecraft-launcher/releases/download/v0.77.0/xmcl-0.77.0-win32-ia32.zip",
+            "hash": "75af6463ef6c7f72aad5e31858a6a7ba3cac8f4d95365867a3af36a37bb6b366"
         }
     },
     "shortcuts": [
