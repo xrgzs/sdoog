@@ -1,0 +1,41 @@
+{
+    "version": "0.24.0",
+    "description": "The desktop workspace for AI coding agents.",
+    "homepage": "https://github.com/vastsa/PI-Desktop",
+    "license": "LGPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.24.0/PI-Desktop-Portable-0.24.0.zip",
+            "hash": "6e2ab5218388eb51e66d44e19998bd03f98ea6bd122274d0ea78ed8ddf7f3ffd"
+        }
+    },
+    "installer": {
+        "script": [
+            ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+            "New-PersistDirectory \"$env:USERPROFILE\\.pi-desktop\" \"$persist_dir\\.pi-desktop\" -Migrate",
+            "New-PersistDirectory \"$env:APPDATA\\PI-Desktop\" \"$persist_dir\\appdata\" -Migrate"
+        ]
+    },
+    "pre_uninstall": [
+        "$bucket = $install.bucket",
+        ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
+        "Stop-App",
+        "Remove-Junction \"$env:USERPROFILE\\.pi-desktop\"",
+        "Remove-Junction \"$env:APPDATA\\PI-Desktop\""
+    ],
+    "bin": "PI-Desktop.exe",
+    "shortcuts": [
+        [
+            "PI-Desktop.exe",
+            "PI-Desktop"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/vastsa/PI-Desktop/releases/download/v$version/PI-Desktop-Portable-$version.zip"
+            }
+        }
+    }
+}
