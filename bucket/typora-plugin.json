@@ -1,11 +1,11 @@
 {
-    "version": "1.19.19",
+    "version": "1.19.20",
     "description": "Typora plugin. feature enhancement tool | Typora 插件，功能增强工具",
     "homepage": "https://github.com/obgnail/typora_plugin",
     "license": "MIT",
     "depends": "typora",
-    "url": "https://github.com/obgnail/typora_plugin/releases/download/1.19.19/typora-plugin@v1.19.19.zip",
-    "hash": "e389d1a3a9c138a0157b542f96f277a577890b146938d22650e423ab7c831b93",
+    "url": "https://github.com/obgnail/typora_plugin/releases/download/1.19.20/typora-plugin@v1.19.20.zip",
+    "hash": "af4ccad11e2d3387f3e7815dbe154b3707dcee72ff5e961ac65ad3d3f5e8dc79",
     "installer": {
         "script": [
             "ensure \"$(scoop prefix typora)\\resources\"",
