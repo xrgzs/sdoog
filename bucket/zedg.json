@@ -1,16 +1,16 @@
 {
-    "version": "1.32.0",
+    "version": "1.33.0",
     "description": "Zed Editor (Localized / 汉化版)",
     "homepage": "https://github.com/x6nux-oss/zed-globalization",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.32.0/zedg-zh-cn-windows-x86_64-v1.32.0.zip",
-            "hash": "0b2093ef330bc206702a0f98f53159511ebbfe531cc633f5bebe520ee324093c"
+            "url": "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.33.0/zedg-zh-cn-windows-x86_64-v1.33.0.zip",
+            "hash": "36d677cf8cfb46930c73eaf0f3411c33381ab854101a19f013385a139ca43f7e"
         },
         "arm64": {
-            "url": "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.32.0/zedg-zh-cn-windows-aarch64-v1.32.0.zip",
-            "hash": "3cd97c829d0ab2a315bc576761af89ec680e6863e202ee4296fa1d1ea9ef325a"
+            "url": "https://github.com/x6nux-oss/zed-globalization/releases/download/v1.33.0/zedg-zh-cn-windows-aarch64-v1.33.0.zip",
+            "hash": "8eb7f4deb866dbcbb38c8ed90e4103a2f118365cc1287182b95b24afe3056302"
         }
     },
     "bin": [
