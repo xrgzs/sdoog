@@ -1,10 +1,10 @@
 {
-    "version": "0.19.4",
+    "version": "0.19.5",
     "description": "Starward is an open-source third-party launcher developed to address the aforementioned shortcomings. It supports all PC games on of HoYoverse and aims to completely replace the official launcher.",
     "homepage": "https://starward.scighost.com/",
     "license": "MIT license",
-    "url": "https://github.com/Scighost/Starward/releases/download/0.19.4/Starward_Portable_0.19.4_x64.7z",
-    "hash": "3267665f86c758348351cab5e46565b29282ddf873a74a3be0e6e04307c7a6de",
+    "url": "https://github.com/Scighost/Starward/releases/download/0.19.5/Starward_Portable_0.19.5_x64.7z",
+    "hash": "d4a3f9fc713e1036b06866333bc1e82d2cd2ea8b25481af0bd0ac5c5efec1e5f",
     "pre_install": [
         "New-Item -Path \"$dir\" -Name \"config.ini\" -ItemType \"file\" -Force -ErrorAction SilentlyContinue | Out-Null",
         "New-Item -Path \"$dir\" -Name \"StarwardDatabase.db\" -ItemType \"file\" -Force -ErrorAction SilentlyContinue | Out-Null"
