@@ -1,12 +1,12 @@
 {
-    "version": "26.1212.4238.0",
+    "version": "26.1212.5555.0",
     "description": "A coding agent that helps you build and ship with AI—powered by ChatGPT.",
     "homepage": "https://openai.com/codex/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Codex/Codex_26.1212.4238.0_x64.msix#/dl.7z",
-            "hash": "44aa7d35e7a6928e7f3a3a759a69848625e2742db0e32cb11a4a6eeb1bf2c317"
+            "url": "https://list.xrgzs.top/d/pxy/Software/Tools/Backup/Codex/Codex_26.1212.5555.0_x64.msix#/dl.7z",
+            "hash": "f853968f4fcf54fe6cc72d693ca633fe8094de921d8fea47cff51d6234b31cce"
         }
     },
     "suggest": {
