@@ -1,16 +1,16 @@
 {
-    "version": "4.102.0",
+    "version": "4.103.0",
     "description": "(sudo) Docker Desktop. Open platform for developers and sysadmins to build, ship, and run distributed applications, whether on laptops, data center VMs, or the cloud.",
     "homepage": "https://www.docker.com/products/docker-desktop/",
     "license": "Proprietary",
     "architecture": {
         "arm64": {
             "url": "https://list.xrgzs.top/d/pxy/Software/Docker/Desktop/win/main/arm64/Docker%20Desktop%20Installer.exe#/installer.exe",
-            "hash": "14cb80505684673c3e64e755dbed08cd834311486048fc00deef80ffb427c126"
+            "hash": "6bd55b7d32f12640aae5ccc3e5d0b5fef04563681267eb7f0f5d568baff9ec2f"
         },
         "64bit": {
             "url": "https://list.xrgzs.top/d/pxy/Software/Docker/Desktop/win/main/amd64/Docker%20Desktop%20Installer.exe#/installer.exe",
-            "hash": "2316010b90643b9b762b57bb3b1711994a1b508478513d24cb63d6b24a9e2862"
+            "hash": "f4466956220afa71a3faaba6ee37b695dba9ec5e26f8e59081556f107dd9f81a"
         }
     },
     "shortcuts": [
