@@ -1,13 +1,13 @@
 {
     "##": "苏妈NB，指定官网爬取会卡死",
-    "version": "26.11.2",
+    "version": "26.12.1",
     "description": "AMD Software: Adrenalin Edition Driver for Windows® 10 & Windows® 11 64-bit",
     "homepage": "https://github.com/nunodxxd/AMD-Software-Adrenalin",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nunodxxd/AMD-Software-Adrenalin/releases/download/26.11.2/whql-amd-software-adrenalin-edition-26.11.2-win11-c.exe#/dl.7z",
-            "hash": "d110847beac0a0f7356104531ebae119c0140ab16bbbf0bdf596fbc71a29e36b"
+            "url": "https://github.com/nunodxxd/AMD-Software-Adrenalin/releases/download/26.12.1/whql-amd-software-adrenalin-edition-26.12.1-win11-c.exe#/dl.7z",
+            "hash": "876578ee3941104c10415a7691873ff8a597600adae3d020d765ae7b68001b29"
         }
     },
     "extract_to": "installer",
