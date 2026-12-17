@@ -1,5 +1,5 @@
 {
-    "version": "4.0.0",
+    "version": "4.0.1",
     "description": "Generic Interoperability Mod Launcher (GIML) - 通用模组兼容启动器，Mod 兼容性与报错修复工具",
     "homepage": "https://github.com/CHN-HelloWorld/GIML",
     "license": {
@@ -9,11 +9,11 @@
     "notes": "Requires Windows 10/11, administrator privileges, and an NTFS volume. Supports one-click launch via 'GIML.exe --auto-launch'.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/CHN-HelloWorld/GIML/releases/download/V4.0.0/GIML.V4.0.0.zip",
-            "hash": "ac13604cf1c05609b8229ced9ffc17aeac50519c0c2c6f67f656bc29a51f9c8c"
+            "url": "https://github.com/CHN-HelloWorld/GIML/releases/download/V4.0.1/GIML.V4.0.1.zip",
+            "hash": "7010954e97cd51c3817389833b5415cd02bc1256f230100dd46524c756cbcbf3"
         }
     },
-    "extract_dir": "GIML V4.0.0",
+    "extract_dir": "GIML V4.0.1",
     "bin": "GIML.exe",
     "shortcuts": [
         [
