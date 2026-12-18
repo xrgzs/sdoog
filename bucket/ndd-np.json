@@ -1,12 +1,12 @@
 {
-    "version": "3.9.3",
+    "version": "3.9.4",
     "description": "一个支持windows/linux/mac的文本编辑器，目标是要替换notepad++，来自中国。",
     "homepage": "https://gitee.com/cxasm/notepad--",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://gitee.com/cxasm/notepad--/releases/download/v3.9.3/Notepad--v3.9.3-plugin-Installer.exe",
-            "hash": "517d2d6384efcf26ab66e9685cd7850fd51317cba38e584c8c1ee5de72f29323"
+            "url": "https://gitee.com/cxasm/notepad--/releases/download/v3.9.4/Notepad--v3.9.4-plugin-Installer.exe",
+            "hash": "2666c7d20cb26c75a71a56d2ecb094c356c3b1f4a499b8fee7495f01640bcd2f"
         }
     },
     "bin": [
