@@ -1,13 +1,13 @@
 {
-    "version": "9.0.15.261208007.202612200846",
+    "version": "9.0.18.261215003.202612300315",
     "description": "钉钉，让进步发生",
     "homepage": "https://www.dingtalk.com/",
     "license": {
         "identifier": "EULA",
         "url": "https://tms.dingtalk.com/markets/dingtalk/service-terms-zh"
     },
-    "url": "https://dtapp-cast.dingtalk.com/202612200846/e13b5d56aa2108a03305622a8ed575f9/dingtalk-desktop/win_installer/Release/DingTalk_v9.0.15.261208007.exe#/dl.7z",
-    "hash": "md5:979d71eb91c06f5b458920635b8ce099",
+    "url": "https://dtapp-cast.dingtalk.com/202612300315/abc9d2a3ec9f557d88bb2ff5c4777c7b/dingtalk-desktop/win_installer/Release/DingTalk_v9.0.18.261215003.exe#/dl.7z",
+    "hash": "md5:ec129c43be65bd4216eb8cc67c4518f4",
     "pre_install": [
         "ensure \"$dir\\main\\current\"",
         "Move-Item \"$dir\\build\\dist\\*\" \"$dir\\main\\current\" -Force",
