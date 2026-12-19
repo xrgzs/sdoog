@@ -1,10 +1,10 @@
 {
-    "version": "2026.12.16",
+    "version": "2026.12.20",
     "homepage": "https://moesnow.github.io/March7thAssistant/",
     "description": "崩坏：星穹铁道全自动 三月七小助手",
     "license": "GPL-3.0-or-later",
-    "url": "https://github.com/moesnow/March7thAssistant/releases/download/v2026.12.16/March7thAssistant_full.7z",
-    "hash": "cb7ce166db5dfab4206e9e87916dde7cf9ba4b98806838573d697cd9e1ebbbb2",
+    "url": "https://github.com/moesnow/March7thAssistant/releases/download/v2026.12.20/March7thAssistant_full.7z",
+    "hash": "c515a3fbc741e1aeffc2de1527887fc4a17d69c8b410405792b97ea1c2c6bb54",
     "extract_dir": "March7thAssistant_full",
     "shortcuts": [
         [
