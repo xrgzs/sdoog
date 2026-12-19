@@ -1,16 +1,16 @@
 {
-    "version": "20261218222524",
+    "version": "20261219181302",
     "description": "aria2 static build with OpenSSL 4.x, ECH and HTTP/3",
     "homepage": "https://cnb.cool/yukaidi/aria2",
     "license": "GPL-2.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://cnb.cool/yukaidi/aria2/-/releases/download/20261218222524/aria2c-x86_64-windows.exe#/aria2c.exe",
-            "hash": "305f0c80d9fe7e5c443c5a042159a83c77384886c228cd97c69e445325efbb34"
+            "url": "https://cnb.cool/yukaidi/aria2/-/releases/download/20261219181302/aria2c-x86_64-windows.exe#/aria2c.exe",
+            "hash": "d5c1e75dbee272fe4881589ef9ce9c53aeb11f86143ffd427e94f765fc4746cd"
         },
         "32bit": {
-            "url": "https://cnb.cool/yukaidi/aria2/-/releases/download/20261218222524/aria2c-i686-windows.upx.exe#/aria2c.exe",
-            "hash": "61659a5a0d3a997807f1f9aa7508f0eb551e04b12c82d34533e6fed762435831"
+            "url": "https://cnb.cool/yukaidi/aria2/-/releases/download/20261219181302/aria2c-i686-windows.upx.exe#/aria2c.exe",
+            "hash": "cdbdcf860c2bdc3ebb3cb237835eac6b6a9f05e65be886c7db8a994d9856d91f"
         }
     },
     "bin": "aria2c.exe",
