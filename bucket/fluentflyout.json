@@ -1,12 +1,12 @@
 {
-    "version": "2.18.0",
+    "version": "2.18.1",
     "description": "The modern, open source Flyout app for Windows 11. Media Flyouts, Taskbar Widgets and more.",
     "homepage": "https://fluentflyout.com/",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://files.fluentflyout.com/FluentFlyout_2.18.0_x64_Installer.zip",
-            "hash": "308f050116489c693de61dc976b52365a62322ca78b904e602d147fe90daf4fb"
+            "url": "https://files.fluentflyout.com/FluentFlyout_2.18.1_x64_Installer.zip",
+            "hash": "c09d02b2b621d6d117dec6f7f6ceb891a4fc9f9d5a8b3a112528ca20a49d5c13"
         }
     },
     "extract_to": "Deploy",
