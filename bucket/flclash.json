@@ -1,12 +1,12 @@
 {
-    "version": "0.9.6",
+    "version": "0.9.7",
     "description": "基于ClashMeta的多平台代理客户端，简单易用，开源无广告。",
     "homepage": "https://github.com/chen08209/FlClash",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.6/FlClash-0.9.6-windows-amd64-portable.zip",
-            "hash": "e97f6081abb32f0ea2b9ad5a3ceb960d4b12fea7708e2df353f9a1f760826ddd"
+            "url": "https://github.com/chen08209/FlClash/releases/download/v0.9.7/FlClash-0.9.7-windows-amd64-portable.zip",
+            "hash": "701ecf2e6e26b3eb703f1adc32283a72319a1f7b1a24f49857794c94a667edad"
         }
     },
     "shortcuts": [
