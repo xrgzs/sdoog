@@ -1,13 +1,13 @@
 {
-    "version": "1.9.1",
+    "version": "1.9.2",
     "description": "SnowShot 是一款功能强大的截图工具，集成了文字识别、翻译和 AI 对话等功能",
     "homepage": "https://snowshot.top",
     "license": "GPL-3.0-or-later",
     "notes": "升级前请先退出 Snow Shot，并使用 scoop update snowshot 代替软件内置的更新功能。",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mg-chao/snow-shot/releases/download/v1.9.1_snow-shot/snow-shot-1.9.1-windows-x64-portable.zip",
-            "hash": "906bb182db01f6e58fb4c1c2dc4348f7235be849af33dd8b7d27adff3f1e2405"
+            "url": "https://github.com/mg-chao/snow-shot/releases/download/v1.9.2_snow-shot/snow-shot-1.9.2-windows-x64-portable.zip",
+            "hash": "4d1890e575ae300a4d3fbcf19ed77be83f280ae9db7770ed90180511a259e698"
         }
     },
     "bin": [
