@@ -14,21 +14,23 @@
             "Remove-Item \"$dir\\uninstall.exe\", \"$dir\\`$*\" -Force -Recurse -ErrorAction SilentlyContinue | Out-Null",
             ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
             "New-PersistDirectory \"$env:APPDATA\\dsh-tauri\" \"$persist_dir\\AppData\" -Migrate",
-            "$dsh_path = Join-Path $env:USERPROFILE '.dsh'",
-            "$persist_dsh = Join-Path $persist_dir 'USERPROFILE\\.dsh'",
-            "$legacy_dsh = Join-Path (Split-Path $persist_dir -Parent) 'deepseek-harness-desktop\\USERPROFILE\\.dsh'",
-            "$dsh_item = Get-Item -LiteralPath $dsh_path -ErrorAction SilentlyContinue",
-            "$source_dsh = $null",
-            "if ($dsh_item -and $dsh_item.LinkType -eq 'Junction') {",
-            "    $source_dsh = $dsh_path",
-            "} elseif (!$dsh_item -and (Test-Path $legacy_dsh)) {",
-            "    $source_dsh = $legacy_dsh",
-            "}",
-            "if ($source_dsh -and !(Test-Path $persist_dsh)) {",
-            "    New-Item $persist_dsh -ItemType Directory -Force | Out-Null",
-            "    Get-ChildItem -LiteralPath $source_dsh -Force | Copy-Item -Destination $persist_dsh -Recurse -Force",
-            "}",
-            "New-PersistDirectory $dsh_path $persist_dsh -Migrate"
+            "if (!$env:DSH_HOME) {",
+            "    $dsh_path = Join-Path $env:USERPROFILE '.dsh'",
+            "    $persist_dsh = Join-Path $persist_dir 'USERPROFILE\\.dsh'",
+            "    $legacy_dsh = Join-Path (Split-Path $persist_dir -Parent) 'deepseek-harness-desktop\\USERPROFILE\\.dsh'",
+            "    $dsh_item = Get-Item -LiteralPath $dsh_path -ErrorAction SilentlyContinue",
+            "    $source_dsh = $null",
+            "    if ($dsh_item -and $dsh_item.LinkType -eq 'Junction') {",
+            "        $source_dsh = $dsh_path",
+            "    } elseif (!$dsh_item -and (Test-Path $legacy_dsh)) {",
+            "        $source_dsh = $legacy_dsh",
+            "    }",
+            "    if ($source_dsh -and !(Test-Path $persist_dsh)) {",
+            "        New-Item $persist_dsh -ItemType Directory -Force | Out-Null",
+            "        Get-ChildItem -LiteralPath $source_dsh -Force | Copy-Item -Destination $persist_dsh -Recurse -Force",
+            "    }",
+            "    New-PersistDirectory $dsh_path $persist_dsh -Migrate",
+            "}"
         ]
     },
     "shortcuts": [
@@ -47,7 +49,7 @@
         ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
         "Stop-App",
         "Remove-Junction \"$env:APPDATA\\dsh-tauri\"",
-        "Remove-Junction \"$env:USERPROFILE\\.dsh\""
+        "if ((Get-Item -LiteralPath \"$env:USERPROFILE\\.dsh\" -Force -ErrorAction SilentlyContinue).LinkType -eq \"Junction\") { Remove-Junction \"$env:USERPROFILE\\.dsh\" }"
     ],
     "checkver": {
         "github": "https://github.com/dsh-tauri/deepseek-harness-desktop"
