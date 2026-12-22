@@ -1,5 +1,5 @@
 {
-    "version": "9.9.33.260813",
+    "version": "9.9.38.55173",
     "description": "An instant messaging tool that gives you the best way to keep in touch with your friends and family, Build with Electron",
     "homepage": "https://im.qq.com",
     "license": {
@@ -8,16 +8,16 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.33/release/497e2f1f/QQ_9.9.33_260813_x64_01.exe#/dl.7z",
-            "hash": "b25c0d3ce9df764074a9118d0ded927e1b2d7ebf60e306112e8df18a040ec492"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x64.exe#/dl.7z",
+            "hash": "210da461038eed54d757084d74cc9bee4a2f04ca4fbecab91d332b0b3b627e45"
         },
         "32bit": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.33/release/497e2f1f/QQ_9.9.33_260813_x86_01.exe#/dl.7z",
-            "hash": "fd7214c7a70a6e0eb46781e0d653d5c56b0d496d2f710b4d5c07939c40b73be6"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/8742bdc3/QQ9.9.38.55173_x86.exe#/dl.7z",
+            "hash": "72d7aaac87bf143e57df40dd050353c6d94cba06172e789e88ce3938c63b1e60"
         },
         "arm64": {
-            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.33/release/497e2f1f/QQ_9.9.33_260813_arm64_01.exe#/dl.7z",
-            "hash": "ee77d6d8bdfc4f4c9bf9c6d2521322ff410d2614a7e8ba005aaa9703fc9ef174"
+            "url": "https://qqdl.gtimg.cn/qqfile/QQNT/9.9.38/beta/93682e04/QQ9.9.38.55173_arm64.exe#/dl.7z",
+            "hash": "4b51df0f3dc76a243e41eda3d333fb29aa26c8ac105eaaa86d7f357290c60ce9"
         }
     },
     "installer": {
@@ -53,27 +53,28 @@
     },
     "checkver": {
         "script": [
-            "# Please keep this script. Using 'cdn-go.cn' may result in receiving expired cache responses.",
-            "$url = 'https://cdn-go.cn/qq-web/im.qq.com_new/latest/rainbow/windowsConfig.js'",
-            "$hostname = ([Uri]$url).Host",
-            "$records = Resolve-DnsName 'cdn-go.cn.cloud.tc.qq.com' -Type A -DnsOnly -ErrorAction Ignore",
-            "$ip = $records | Where-Object { $_.QueryType -eq 'A' -and $_.IPAddress } | Select-Object -ExpandProperty IP4Address -First 1",
-            "$url = $url -Replace [regex]::Escape($hostname), $ip",
-            "Invoke-WebRequest -Uri $url -UseBasicParsing -Headers @{'Host' = $hostname} | Select-Object -ExpandProperty Content"
+            "# Tencent moved the official installers to qqfile/QQNTV2 and now signs those URLs, so plain GET requests to the",
+            "# release channel get 403. The public qqfile/QQNT/<version>/beta/<path>/QQ<version>_<arch>.exe files are still",
+            "# served without a signature, so track those through the WinGet manifest of Tencent.QQ.NT.",
+            "Import-Module \"$pwd\\bin\\WinGet.psm1\"",
+            "$Manifest = Get-WinGetManifest -Id 'Tencent.QQ.NT'",
+            "$x64 = ($Manifest.Installers | Where-Object { $_.Architecture -eq 'x64' }).InstallerUrl",
+            "$x86 = ($Manifest.Installers | Where-Object { $_.Architecture -eq 'x86' }).InstallerUrl",
+            "$arm64 = ($Manifest.Installers | Where-Object { $_.Architecture -eq 'arm64' }).InstallerUrl",
+            "return \"$($Manifest.PackageVersion)=====$x64=====$x86=====$arm64\""
         ],
-        "regex": "QQNT/([\\d.]+)/release/([a-z0-9]+)/QQ_[\\d.]+_(\\d+)_x86_01.exe",
-        "replace": "${1}.${3}"
+        "regex": "(?<version>.*)=====(?<url64>[^=]+)=====(?<url86>[^=]+)=====(?<urlarm>[^=]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://qqdl.gtimg.cn/qqfile/QQNT/$match1/release/$match2/QQ_$match1_$match3_x64_01.exe#/dl.7z"
+                "url": "$matchUrl64#/dl.7z"
             },
             "32bit": {
-                "url": "https://qqdl.gtimg.cn/qqfile/QQNT/$match1/release/$match2/QQ_$match1_$match3_x86_01.exe#/dl.7z"
+                "url": "$matchUrl86#/dl.7z"
             },
             "arm64": {
-                "url": "https://qqdl.gtimg.cn/qqfile/QQNT/$match1/release/$match2/QQ_$match1_$match3_arm64_01.exe#/dl.7z"
+                "url": "$matchUrlarm#/dl.7z"
             }
         }
     }
