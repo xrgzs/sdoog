@@ -1,10 +1,10 @@
 {
     "homepage": "https://y.qq.com/",
     "description": "(sudo) QQ音乐 PC客户端 海量高品质曲库尽享",
-    "version": "22.9.2",
+    "version": "22.9.3",
     "license": "Proprietary",
-    "url": "https://c.y.qq.com/cgi-bin/file_redirect.fcg?bid=dldir&file=ecosfile%2Fmusic_clntupate%2Fpc%2Fother%2FQQMusic_Setup_2292.exe&sign=1-ffb436e4dc4ee2ddcd1df0e801a4d70d469834982350a8c7f8ac75cbe6cb642f-6b211c4e#/dl.7z",
-    "hash": "d6ec5a49878c42693048f9d6f84dd537025e06027f2d420a422070faeab0bd0c",
+    "url": "https://c.y.qq.com/cgi-bin/file_redirect.fcg?bid=dldir&file=ecosfile%2Fmusic_clntupate%2Fpc%2Fother%2FQQMusic22.93.3918.1217.exe&sign=1-518db529d3225e3f67cc59db805c00c2bb209e13a8b8fea67529cc15a9ddff3e-6b23d57c#/dl.7z",
+    "hash": "a59563f6b3ce22e496e2bc71e07f389cad1df5c3c7cc6bbe0ada58a19f34f7ca",
     "installer": {
         "script": [
             ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
