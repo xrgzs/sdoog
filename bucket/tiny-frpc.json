@@ -1,18 +1,18 @@
 {
-    "version": "0.1.4",
+    "version": "0.1.5",
     "description": "tiny frpc using ssh protocol with frps",
     "homepage": "https://github.com/gofrp/tiny-frpc",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gofrp/tiny-frpc/releases/download/v0.1.4/tiny-frpc_0.1.4_windows_amd64.zip",
-            "hash": "71f22412c5957c94dd5b43a48baf17c69536597a5f6febfc91a62bd96b7cd2bc",
-            "extract_dir": "tiny-frpc_0.1.4_windows_amd64"
+            "url": "https://github.com/gofrp/tiny-frpc/releases/download/v0.1.5/tiny-frpc_0.1.5_windows_amd64.zip",
+            "hash": "85062836177507ac961e3a2e08f228718efaafb804fccf7eb07aa793d345b7e1",
+            "extract_dir": "tiny-frpc_0.1.5_windows_amd64"
         },
         "arm64": {
-            "url": "https://github.com/gofrp/tiny-frpc/releases/download/v0.1.4/tiny-frpc_0.1.4_windows_arm64.zip",
-            "hash": "c16973bf6fe9336deca8ce99f5c79315a18b8a07ecb56ce85236637cf46c965e",
-            "extract_dir": "tiny-frpc_0.1.4_windows_arm64"
+            "url": "https://github.com/gofrp/tiny-frpc/releases/download/v0.1.5/tiny-frpc_0.1.5_windows_arm64.zip",
+            "hash": "af92588c00f33184e5bedee4faabc0cd10e93de5441545a556f30288943228e8",
+            "extract_dir": "tiny-frpc_0.1.5_windows_arm64"
         }
     },
     "bin": [
