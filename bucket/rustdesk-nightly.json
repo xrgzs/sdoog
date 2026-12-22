@@ -1,5 +1,5 @@
 {
-    "version": "2026.12.21.012236",
+    "version": "2026.12.22.015413",
     "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
     "homepage": "https://github.com/rustdesk/rustdesk",
     "license": "AGPL-3.0-only",
@@ -10,12 +10,12 @@
     "architecture": {
         "64bit": {
             "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86_64.msi",
-            "hash": "45cfd5edfab3b82100f2eee1b62b4d9cf56b0b8d35e57c6ea996fd65020e58c3",
+            "hash": "a3493e015febc50cbc93910c854c2d5da30fae393aec766f2824410e990198f5",
             "extract_dir": "PFiles64\\RustDesk"
         },
         "32bit": {
             "url": "https://github.com/rustdesk/rustdesk/releases/download/nightly/rustdesk-1.5.5-x86-sciter.exe#/RustDesk.exe",
-            "hash": "584a6b39cae3115d647ea5a2babe8785f19731c75dff9079e54c71feb52b04ec"
+            "hash": "42bde013f0c8608176c9a1113cb303320da4e1b828e87737e6114611113af56c"
         }
     },
     "shortcuts": [
