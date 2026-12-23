@@ -1,12 +1,12 @@
 {
-    "version": "26.12.3",
+    "version": "26.12.4",
     "description": "Cross Platform Xray-core Client",
     "homepage": "https://github.com/OneXray/OneXray",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OneXray/OneXray/releases/download/v26.12.3/OneXray-windows-amd64.zip",
-            "hash": "e62c9ca3ade81527c19006244d9451d15646bbf1779521eb843f9d803b7cba18"
+            "url": "https://github.com/OneXray/OneXray/releases/download/v26.12.4/OneXray-windows-amd64.zip",
+            "hash": "25248a7502f57a1cbb926aaafe61d5f3ce6d42acba411698fca5948c84944753"
         }
     },
     "shortcuts": [
