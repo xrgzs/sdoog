@@ -1,11 +1,11 @@
 {
-    "version": "2026.12.22.e69c8d9",
+    "version": "2026.12.23.ea0aaff",
     "homepage": "https://github.com/gaboolic/rime-frost",
     "description": "白霜词库：蒹葭苍苍，白露为霜。基于雾凇拼音重制的，更纯净、词频准确、智能的词库。使用745396750字的高质量语料，进行分词，重新统计字频、词频，归一化。白霜词库是目前rime方案下最好的词库，在不使用智能模型的情况下可以超越使用智能模型的词库方案。",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/gaboolic/rime-frost/archive/e69c8d9994ddc378d63a3f6e60e9122e9f29da9b.zip",
-    "hash": "35d3b4b95b074068864decd0eacda8e16c87fa01b2ccc4498a22934a0a2a816c",
-    "extract_dir": "rime-frost-e69c8d9994ddc378d63a3f6e60e9122e9f29da9b",
+    "url": "https://github.com/gaboolic/rime-frost/archive/ea0aaffe9365b7cd0dc33a25fab95cc49b28eb0f.zip",
+    "hash": "d3951c7123f7828dd3d7d7f36f0a4e956762bd2aa8de7f86f40f534f51a6ba17",
+    "extract_dir": "rime-frost-ea0aaffe9365b7cd0dc33a25fab95cc49b28eb0f",
     "depends": "weasel",
     "extract_to": "rime-frost",
     "post_install": [
