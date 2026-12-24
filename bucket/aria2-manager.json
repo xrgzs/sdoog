@@ -1,10 +1,10 @@
 {
-    "version": "1.1.9",
+    "version": "1.2.0",
     "description": "Aria2 Manager is a useful tool that allows user to run Aria2 in the background easily.",
     "homepage": "https://aria2e.com/",
     "license": "BSD-3-Clause",
-    "url": "https://github.com/alexhua/Aria2-Manager/releases/download/v1.1.9/Aria2Manager-Full.zip",
-    "hash": "a2a42ec4ae53c9c581efe07553f429fd1b06c7fbf52dca07eb6f8e31bc3beb51",
+    "url": "https://github.com/alexhua/Aria2-Manager/releases/download/v1.2.0/Aria2Manager-Full.zip",
+    "hash": "280f981b2af0a67cfff0ac0ba91c5a0f50871e0885aaaa196a8dc010d8ec60e3",
     "notes": [
         "Aria2 Explorer - Web Browser Extensions:",
         "* Chrome: https://chrome.google.com/webstore/detail/mpkodccbngfoacfalldjimigbofkhgjn",
