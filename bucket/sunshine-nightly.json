@@ -1,5 +1,5 @@
 {
-    "version": "2026.1222.190142",
+    "version": "2026.1224.51019",
     "description": "A Gamestream host for Moonlight",
     "homepage": "https://github.com/LizardByte/Sunshine",
     "license": "GPL-3.0-only",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/LizardByte/Sunshine/releases/download/v2026.1222.190142/Sunshine-Windows-AMD64-lite.zip",
-            "hash": "5d4a82fc4a27cc9688ca434ed097b7041bcaff0605fc60329892b956f4fef329"
+            "url": "https://github.com/LizardByte/Sunshine/releases/download/v2026.1224.51019/Sunshine-Windows-AMD64-lite.zip",
+            "hash": "bb2ea0e34a4434207b4f6226ba00b454d2dbf2adb6efebcbe79bc2d4e404154a"
         }
     },
     "extract_dir": "Sunshine",
