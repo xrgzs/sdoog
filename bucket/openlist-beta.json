@@ -1,20 +1,20 @@
 {
-    "version": "2026.12.20.170055",
+    "version": "2026.12.24.100808",
     "description": "A file list program that supports multiple storages, powered by Gin and SolidJS, fork of AList.",
     "homepage": "https://oplist.org/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
             "url": "https://github.com/OpenListTeam/OpenList/releases/download/beta/openlist-windows-amd64.zip",
-            "hash": "6ae21f435cfe15c3a158d381b81f6a0daef954d3deabfd20abbf8057de29ef60"
+            "hash": "fdfb943db9c7b3ca68571a54ed50b7ea52e42e8de53dd2d295831a35f03b25ff"
         },
         "32bit": {
             "url": "https://github.com/OpenListTeam/OpenList/releases/download/beta/openlist-windows-386.zip",
-            "hash": "a506b38811fc1a31da85ed3dbe3d14b457c2a71f832dbd8b3258c8d23a0a2c32"
+            "hash": "5240c14bba6bcc7ad04375d3b5749340ab0b38652c3afd86cec9f4a7a2295be5"
         },
         "arm64": {
             "url": "https://github.com/OpenListTeam/OpenList/releases/download/beta/openlist-windows-amd64.zip",
-            "hash": "6ae21f435cfe15c3a158d381b81f6a0daef954d3deabfd20abbf8057de29ef60"
+            "hash": "fdfb943db9c7b3ca68571a54ed50b7ea52e42e8de53dd2d295831a35f03b25ff"
         }
     },
     "bin": [
