@@ -1,13 +1,13 @@
 {
-    "version": "2.9",
+    "version": "2.91",
     "homepage": "https://www.filecxx.com/zh_CN/index.html",
     "description": "文件蜈蚣是一个全能网络文件上传/下载器, BitTorrent客户端, WebDAV客户端, FTP客户端, 和SSH客户端.",
     "license": "Freeware",
     "notes": "激活码：https://www.filecxx.com/zh_CN/activation_code.html",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/filecxx/FileCentipede/releases/download/2.9/filecxx_2.9_win_x64.zip",
-            "hash": "846d39d47ac0ebf3635076ca82d28f65fc1e6d5645d7fcb8d8b743e4b1a82465"
+            "url": "https://github.com/filecxx/FileCentipede/releases/download/2.91/filecxx_2.91_win_x64.zip",
+            "hash": "24415873d764c28a5d55c88a60576b7c386e877735261fcd568da819289dff2c"
         }
     },
     "bin": "lib\\filec.exe",
