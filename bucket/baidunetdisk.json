@@ -33,7 +33,11 @@
             "Remove-Item \"$dir\\`$*\" -Recurse -Force",
             "Rename-Item \"$dir\\AutoUpdate\" -NewName \"AutoUpdate_Bak\"",
             "Rename-Item \"$dir\\sysres\" -NewName \"sysres_Bak\"",
-            "Rename-Item \"$dir\\BaiduNetdiskService.Msixbundle\" -NewName \"BaiduNetdiskService.Msixbundle.Bak\""
+            "Rename-Item \"$dir\\BaiduNetdiskService.Msixbundle\" -NewName \"BaiduNetdiskService.Msixbundle.Bak\"",
+            "Remove-Item \"$dir\\AutoUpdate_Bak\", \"$dir\\sysres_Bak\", \"$dir\\BaiduNetdiskService.Msixbundle.Bak\" -Recurse -Force -ErrorAction SilentlyContinue",
+            "Get-ChildItem \"$dir\" -Filter 'Microsoft.*.Appx' | Remove-Item -Force -ErrorAction SilentlyContinue",
+            "Remove-Item \"$dir\\uninst.exe\", \"$dir\\BugReport.exe\", \"$dir\\kernelUpdate.exe\", \"$dir\\YunDetectService.exe\" -Force -ErrorAction SilentlyContinue",
+            "Remove-Item \"$dir\\module\\AiEngine\", \"$dir\\module\\ImageViewer\" -Recurse -Force -ErrorAction SilentlyContinue"
         ]
     },
     "post_install": [
