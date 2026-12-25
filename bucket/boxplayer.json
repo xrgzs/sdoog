@@ -1,12 +1,12 @@
 {
-    "version": "6.0.10",
+    "version": "6.0.11",
     "description": "BoxPlayer（小白羊网盘）是免费开源的跨平台云盘管理器与 AI 智能搜索助手。支持阿里云盘、百度网盘、115、夸克、OneDrive、Google Drive、Dropbox、PikPak 等 10+ 网盘管理，AI 智能搜索，4K HDR 视频播放，Plex/Jellyfin/Emby 客户端。",
     "homepage": "https://xbyvideohub.com/",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.10/boxplayer-6.0.10-win-x64.exe#/dl.7z",
-            "hash": "30ecbb45ef835580ff3b64ba872af3a4e23f3c5dc66b14d91a925ee515f9b98b",
+            "url": "https://github.com/gaozhangmin/boxplayer/releases/download/v6.0.11/boxplayer-6.0.11-win-x64.exe#/dl.7z",
+            "hash": "8168f4065ee1854ccdc48490afa60bccb4ab2bca3c1eaf9d95889bc56315a790",
             "pre_install": "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\""
         }
     },
