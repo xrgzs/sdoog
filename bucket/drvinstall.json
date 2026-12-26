@@ -1,16 +1,16 @@
 {
     "description": "DrvInstall 安装设备驱动程序工具（多线程版）",
-    "version": "9.2026.12.2323",
+    "version": "9.2026.12.2701",
     "homepage": "https://bbs.wuyou.net/forum.php?mod=viewthread&tid=425316",
     "license": "Freeware",
     "architecture": {
         "32bit": {
             "url": "https://gitee.com/sgave/my-app/raw/master/86/DrvInstall_x86.exe#/DrvInstall.exe",
-            "hash": "98461b52da962868d7694eba1457abdf2fd40f70e8c675477dda019849bb881e"
+            "hash": "0e14a6b614192ff6d4f774aaf3f16b2bf40b57d24dba40415693821e54c51724"
         },
         "64bit": {
             "url": "https://gitee.com/sgave/my-app/raw/master/64/DrvInstall.exe#/DrvInstall.exe",
-            "hash": "ca801729126e611b9553e52d79ed490aa38e06d3893876f5bd993aba4034c499"
+            "hash": "47dde6baeec14a2add498689391a411d1b43eb6f222b7e3f708228bd04968e0b"
         }
     },
     "bin": "DrvInstall.exe",
