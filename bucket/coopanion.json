@@ -1,16 +1,16 @@
 {
-    "version": "0.2.30",
+    "version": "0.2.31",
     "description": "AI desktop companion with local workspace, memory, and voice interaction.",
     "homepage": "https://coo.palailab.org/",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Pal-AI-Lab/Coopanion/releases/download/v0.2.30/Coopanion-0.2.30-win-x64-portable.zip",
-            "hash": "713c1b97f6ef29effb2753b662993f5edbf0fc23102d159bd7a5ed76e6b84dd9"
+            "url": "https://github.com/Pal-AI-Lab/Coopanion/releases/download/v0.2.31/Coopanion-0.2.31-win-x64-portable.zip",
+            "hash": "83384e051007cfa9b373a6aa17b9f007e1552810bfee20a02c73031e413a1eb3"
         },
         "arm64": {
-            "url": "https://github.com/Pal-AI-Lab/Coopanion/releases/download/v0.2.30/Coopanion-0.2.30-win-arm64-portable.zip",
-            "hash": "17ea45b5306e0342daa4dfda1935b4a2b191ee82a81f1576fced528d57dbace5"
+            "url": "https://github.com/Pal-AI-Lab/Coopanion/releases/download/v0.2.31/Coopanion-0.2.31-win-arm64-portable.zip",
+            "hash": "b56855e2167f6cde4fec7c6eacbe3ea4463e3bbbaee1555a59ad1de09eecf525"
         }
     },
     "shortcuts": [
