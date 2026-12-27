@@ -1,12 +1,12 @@
 {
-    "version": "0.25.1",
+    "version": "0.25.2",
     "description": "The desktop workspace for AI coding agents.",
     "homepage": "https://github.com/vastsa/PI-Desktop",
     "license": "LGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.25.1/PI-Desktop-Portable-0.25.1.zip",
-            "hash": "11a37ce5312061078ad1d38dee9b04ccfa637909a33cc0372e95077e1d8c1be7"
+            "url": "https://github.com/vastsa/PI-Desktop/releases/download/v0.25.2/PI-Desktop-Portable-0.25.2.zip",
+            "hash": "19d4d1a3d84a4b9d01a58c20ce2711f5edbca1366c2788fd847e628d8e44de85"
         }
     },
     "installer": {
