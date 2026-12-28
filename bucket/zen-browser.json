@@ -36,8 +36,7 @@
     "post_install": [
         "Remove-Item \"$dir\\update-settings.ini\" -Force -ErrorAction SilentlyContinue",
         "Remove-Item \"$dir\\updater.exe\" -Force -ErrorAction SilentlyContinue",
-        "Remove-Item \"$dir\\updater.ini\" -Force -ErrorAction SilentlyContinue",
-        "Remove-Item \"$dir\\uninstall\" -Recurse -Force -ErrorAction SilentlyContinue"
+        "Remove-Item \"$dir\\updater.ini\" -Force -ErrorAction SilentlyContinue"
     ],
     "pre_uninstall": [
         "$bucket = $install.bucket",
