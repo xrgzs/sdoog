@@ -1,11 +1,11 @@
 {
-    "version": "1.8.1.7",
+    "version": "1.8.1.8",
     "description": "InkCanvasForClass Community Edition | 最后一次基于 InkCanvas 控件的倔强...",
     "homepage": "https://inkcanvasforclass.github.io/",
     "license": "GPL-3.0 license",
     "bin": "InkCanvasForClass.exe",
-    "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.7/InkCanvasForClass.CE.1.8.1.7.zip",
-    "hash": "393b7ebdc8bbe21cea55e916eca6d91192bdd5b794f1ff1ed873dc6c58031774",
+    "url": "https://github.com/InkCanvasForClass/community/releases/download/1.8.1.8/InkCanvasForClass.CE.1.8.1.8.zip",
+    "hash": "0842819af43e6c84f8061bf1f6f1efb10000ebf5e8d44fe2e3162f739fe85f71",
     "shortcuts": [
         [
             "InkCanvasForClass.exe",
