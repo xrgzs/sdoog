@@ -1,11 +1,11 @@
 {
-    "version": "5.2.4.12240",
+    "version": "5.2.5.2890",
     "description": "为互动教学而生",
     "homepage": "https://easinote.seewo.com/",
     "license": "Proprietary",
-    "url": "https://imlizhi-store-https.seewo.com/EasiNote5_5.2.4.12240(20261204114736).exe#/dl.7z",
-    "hash": "e66f7d2d8da8b26d8c6b3a131803ae3b15f6a0d4a2b36cf7da7bbc3759a1dd21",
-    "extract_dir": "EasiNote5_5.2.4.12240",
+    "url": "https://cstore-pub-cos-seewo-report-tx.seewo.com/seewo-report_uwiwlypyhhulnhlwhznynyhyophhihhh?sign=q-sign-algorithm%3Dsha1%26q-ak%3DAKIDJUXMxJRLzPaeMp20jDSTFl23pLcdPwDF%26q-sign-time%3D1798528429%3B2113888429%26q-key-time%3D1798528429%3B2113888429%26q-header-list%3Dhost%26q-url-param-list%3Dresponse-content-disposition%26q-signature%3Dd12a6d3c2b8249a134c3a54a84ae849ea53a5e32&response-content-disposition=attachment%3Bfilename%3D%22EasiNoteSetup_5.2.5.2890_seewo.exe%22%3Bfilename%2A%3Dutf-8%27%27EasiNoteSetup_5.2.5.2890_seewo.exe#/dl.7z",
+    "hash": "69daa15820cc710aa38805548ed16b31dfceb79a679870510cc2af84362c8117",
+    "extract_dir": "EasiNote5_5.2.5.2890",
     "shortcuts": [
         [
             "Main\\EasiNote.exe",
