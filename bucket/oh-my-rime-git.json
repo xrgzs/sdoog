@@ -1,11 +1,11 @@
 {
-    "version": "2026.12.22.fe3ec66",
+    "version": "2026.12.29.5eb3aa3",
     "homepage": "https://github.com/Mintimate/oh-my-rime",
     "description": "oh-my-rime 输入法，快速初始化rime⚡，同时适配多个平台💻，也可以叫它『薄荷输入法』，亦或者『Mint Input』。",
     "license": "GPL-3.0-only",
-    "url": "https://github.com/Mintimate/oh-my-rime/archive/fe3ec663d9f97b5bb8dc051753c951e31f0b545f.zip",
-    "hash": "279119a4c799e76f575a9dd63b41fba779b0a73d5315a9df6dad1564ff4a3bbd",
-    "extract_dir": "oh-my-rime-fe3ec663d9f97b5bb8dc051753c951e31f0b545f",
+    "url": "https://github.com/Mintimate/oh-my-rime/archive/5eb3aa3eb28a44cdbd641db5af3bba907f7088fe.zip",
+    "hash": "4822922a3c4dcb4b2eaf88fe27980d260cbe7ce4b4135ab4a1a8816e60d6cdb5",
+    "extract_dir": "oh-my-rime-5eb3aa3eb28a44cdbd641db5af3bba907f7088fe",
     "depends": "weasel",
     "extract_to": "oh-my-rime",
     "post_install": [
