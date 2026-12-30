@@ -38,6 +38,9 @@
         "Remove-Item \"$dir\\updater.exe\" -Force -ErrorAction SilentlyContinue",
         "Remove-Item \"$dir\\updater.ini\" -Force -ErrorAction SilentlyContinue"
     ],
+    "env_set": {
+        "MOZ_LEGACY_PROFILES": "1"
+    },
     "pre_uninstall": [
         "$bucket = $install.bucket",
         ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
