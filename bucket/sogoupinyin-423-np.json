@@ -1,10 +1,10 @@
 {
-    "version": "16.12.0.7313",
+    "version": "16.12.0.7354",
     "description": "搜狗输入法电脑版是装机必备软件，其打字准，词库全，功能强大，使得输入更高效。搜狗拼音输入法最新版，AI打字准确高效。搜狗输入法去广告精简优化版，移除广告程序精简优化后的用着还不错，至少比官方版用着安心些。",
     "homepage": "https://www.423down.com/587.html",
     "license": "Freeware",
-    "url": "https://api.xrgzs.top/sdlp/lanzou/?url=https://www.lanzoui.com/iEiIn4l6go2j&type=down#/installer.exe",
-    "hash": "e72eb9aa39abcfe0008738161e3f2ef39b07663d9e08ded78dfc0f04b4dda5fa",
+    "url": "https://api.xrgzs.top/sdlp/lanzou/?url=https://www.lanzoui.com/ieelh4lbzs5a&type=down#/installer.exe",
+    "hash": "0bd23cdda812d6961ddd27fb3b0734098e0768fd706d9474ab5cc65585fb73fb",
     "installer": {
         "script": [
             ". \"$bucketsdir\\$bucket\\bin\\utils.ps1\"",
