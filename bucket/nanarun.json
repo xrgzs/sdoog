@@ -1,9 +1,9 @@
 {
-    "version": "48816758062",
+    "version": "53157988239",
     "description": "Application runtime environment customization utility",
     "homepage": "https://github.com/M2Team/NanaRun",
-    "url": "https://nightly.link/M2Team/NanaRun/actions/runs/48816758062/NanaRun_CI_Build.zip",
-    "hash": "df3ecccab5b59e0f797b60d30771e2f9aa38b229186ba4b46e327143fb554f49",
+    "url": "https://nightly.link/M2Team/NanaRun/actions/runs/53157988239/NanaRun_CI_Build.zip",
+    "hash": "03a4eb72a94e7f600d76e5d15480fb45e125b7c64a72c2e20f73b9b955d83420",
     "license": "MIT",
     "architecture": {
         "32bit": {
