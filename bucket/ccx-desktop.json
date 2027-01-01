@@ -1,16 +1,16 @@
 {
-    "version": "2.11.0",
+    "version": "2.11.1",
     "description": "Claude / Codex / Gemini AI API proxy and protocol translation gateway",
     "homepage": "https://benedictking.github.io/ccx/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.0/CCX-Desktop-2.11.0-windows-amd64-setup.exe#/dl.7z",
-            "hash": "74f513de041c442ca5d1cba73a9b9c395394f627a0a0d13ec7cdfd02f8aacbed"
+            "url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.1/CCX-Desktop-2.11.1-windows-amd64-setup.exe#/dl.7z",
+            "hash": "efdae64718522c90b3ce854863eee8ad9bc8a800b536256a9dcb194daf0897fa"
         },
         "arm64": {
-            "url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.0/CCX-Desktop-2.11.0-windows-arm64-setup.exe#/dl.7z",
-            "hash": "9a7da6b31d1d3539365d29ff66d5aa9ad19d743d53bca181d775dd62cf46c52e"
+            "url": "https://github.com/BenedictKing/ccx/releases/download/v2.11.1/CCX-Desktop-2.11.1-windows-arm64-setup.exe#/dl.7z",
+            "hash": "516f673047c6cf0d6273010a84cf001ce64e48129608c48b87539c50bc621ad3"
         }
     },
     "shortcuts": [
