@@ -1,18 +1,18 @@
 {
-    "version": "2.33.2",
+    "version": "2.34.0",
     "homepage": "http://www.verysync.com/",
     "description": "一款高效的数据传输工具",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "http://dl.verysync.com/releases/v2.33.2/verysync-windows-amd64-v2.33.2.zip",
-            "hash": "53d7363c1dc021dcdfaefeb27e1d7faf130a1dc83d6ebf0c04530eaa828839db",
-            "extract_dir": "verysync-windows-amd64-v2.33.2"
+            "url": "http://dl.verysync.com/releases/v2.34.0/verysync-windows-amd64-v2.34.0.zip",
+            "hash": "34afbd2cb6a0afc2f2cafdabc2d6b358885a915a0be509881c339ed178dd2ea8",
+            "extract_dir": "verysync-windows-amd64-v2.34.0"
         },
         "32bit": {
-            "url": "http://dl.verysync.com/releases/v2.33.2/verysync-windows-386-v2.33.2.zip",
-            "hash": "f612b0b86edd2498ea45983c2bb43b3c768130f6003af5fa83150abc043de2e8",
-            "extract_dir": "verysync-windows-386-v2.33.2"
+            "url": "http://dl.verysync.com/releases/v2.34.0/verysync-windows-386-v2.34.0.zip",
+            "hash": "1606bc94261e17998bc6f5e8f262aa5609faee8dc9a694ff8bde7fbaeaa50f38",
+            "extract_dir": "verysync-windows-386-v2.34.0"
         }
     },
     "bin": "verysync.exe",
